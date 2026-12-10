@@ -40,6 +40,34 @@ Each row records one team on one cycle day. Set a date for cycle day 1, filter t
 可用 [极排班倒班工具](https://jipaiban.junshian.cn/tools/) 预览周期，或从 [极排班模板中心](https://jipaiban.junshian.cn/templates/) 查找更多场景。
 See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template library](https://jipaiban.junshian.cn/templates/), and the [English Tembri: Shift Planner site](https://jipaiban.junshian.cn/en/).
 
+## 免费在线工具与双语指南直链 / Free Online Tools & Bilingual Guides
+
+### 极研中文免费工具（`jikeyan.cn`）
+
+- [PRISMA 2020 矢量流程图生成器](https://jikeyan.cn/tools/prisma-flow-builder/) — Meta 分析 PRISMA 2020 矢量流程图生成器，支持 SVG / 2x PNG 导出。
+- [临床研究样本量快速估算器](https://jikeyan.cn/tools/sample-size-estimator/) — 临床研究样本量快速估算器。
+- [DOI / PMID 题录与引用格式化器](https://jikeyan.cn/tools/doi-pmid-lookup/) — DOI/PMID 题录与引用格式化器。
+- [合法开放获取 OA 文献检索导航](https://jikeyan.cn/tools/oa-finder/) — 合法开放获取 OA 文献检索导航。
+- [SCI 投稿与课题里程碑倒推器](https://jikeyan.cn/tools/submission-timeline/) — SCI 投稿与课题里程碑倒推器。
+- [极科研指南库](https://jikeyan.cn/guides/) — 32 篇临床科研与文献指南模板。
+
+### JiYan Research English Global Tools & Guides (`global.jikeyan.cn`)
+
+- [PRISMA 2020 Flow Diagram Generator](https://global.jikeyan.cn/en/tools/prisma-2020-flow-diagram/) — Free Online PRISMA 2020 Flow Diagram Generator (SVG & 2x PNG).
+- [Clinical Study Sample Size Calculator](https://global.jikeyan.cn/en/tools/sample-size-calculator/) — Free Clinical Study Sample Size Calculator.
+- [DOI & PMID Citation Generator](https://global.jikeyan.cn/en/tools/doi-citation-generator/) — Free DOI & PMID Citation Generator.
+- [Open Access Paper Finder](https://global.jikeyan.cn/en/tools/open-access-paper-finder/) — Legal Open Access Paper Finder.
+- [English Clinical Research & Literature Guides](https://global.jikeyan.cn/en/guides/) — 16 English Clinical Research & Literature Guides.
+
+### 极排班 / Tembri 免费工具与中英模板（`jipaiban.junshian.cn`）
+
+- [倒班周期日历 `.ics` 生成器](https://jipaiban.junshian.cn/tools/shift-cycle-generator/) — 在线倒班周期日历 `.ics` 生成器。
+- [倒班工时与夜班天数统计器](https://jipaiban.junshian.cn/tools/shift-hours-calculator/) — 倒班工时与夜班天数统计器。
+- [夜班作息恢复计划器](https://jipaiban.junshian.cn/tools/night-shift-sleep-planner/) — 夜班作息恢复计划器。
+- [调班换班沟通卡片生成器](https://jipaiban.junshian.cn/tools/shift-swap-card/) — 调班换班沟通卡片生成器。
+- [中文倒班模板库](https://jipaiban.junshian.cn/templates/) — 16 套中文倒班模板。
+- [English Shift Rotation Templates](https://jipaiban.junshian.cn/en/templates/) — 15 English Shift Rotation Templates (Panama 2-2-3, DuPont, Pitman, 12h ICU, etc.).
+
 ## 官方产品 · Official products
 
 - [极科研 · Jikeyan](https://jikeyan.cn/) 管理临床科研项目、里程碑、等待事项和投稿进度。极科研不是患者级 CRF，不收集患者隐私数据，也没有官方付费聊天或订阅。 Jikeyan tracks project milestones, pending items, and submissions. It has no patient-level CRF, does not collect private patient data, and offers no official paid chat or subscription.
