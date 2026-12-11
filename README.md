@@ -15,7 +15,7 @@ Free, editable templates for managing clinical research projects, tracking journ
 | [科室质控 QI 进度表 · Departmental QI tracker](research-templates/department-qi-tracker.csv) | 从指标口径和基线到改进周期、复测与维持。 Track measures, baseline, improvement cycles, and follow-up. |
 | [多课题周报 · Multi-project weekly update](research-templates/multi-project-weekly-report.md) | 一页记录每项课题的进展、阻塞、决定与下一步。 Summarize progress, blockers, decisions, and next actions across projects. |
 
-CSV 日期使用 `YYYY-MM-DD`。在正式工作表中填写责任人、截止日和可核对的完成凭据。科研模板只记录项目一层的信息，请将患者姓名、住院号、病例或随访明细留在机构批准的系统内。
+CSV 日期使用 `YYYY-MM-DD`。在正式工作表中填写责任人、截止日和可核对的完成凭据。科研模板只记录项目一层的信息，请将可识别患者身份的信息、病例或随访明细留在机构批准的系统内。
 
 Dates use `YYYY-MM-DD`. Assign an owner and a due date to each actionable row, and keep a receipt or decision reference when you close it. Keep patient identifiers and case-level data in institution-approved systems.
 
@@ -75,24 +75,27 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 
 ## 2026 年 12 月最新汇总 · Latest free tools, journals, guides and 2027 calendars
 
-模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **127,424 条线上可索引 URL**，覆盖 8 种语言。
+模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **129,536 条线上可索引 URL**，覆盖 8 种语言；其中倒班站 **4,846 页**。
 
-Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **127,424 live indexable URLs** across 8 languages.
+Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **129,536 live indexable URLs** across 8 languages; the shift site alone is **4,846 pages**.
 
 ### 免费工具与参考库 · Free tools and reference libraries
 
 | 资源 · Resource | 规模 · Size | 入口 · Entry |
 | --- | --- | --- |
 | 临床报告核对单（CONSORT / STROBE / PRISMA / TRIPOD / CARE / STARD，8 语种） · Clinical reporting checklists | 8 languages | [jikeyan.cn/checklists/](https://jikeyan.cn/checklists/) |
+| 12 类出版级医学论文图表模板 · 12 publication-grade clinical figure templates | 12 类 × 3 实现 · 12 types × 3 implementations | [clinical-research-figure-templates](https://github.com/871922384/clinical-research-figure-templates) |
+| 15 个临床样本量与效能公式 · 15 clinical sample-size and power formulas | 零依赖 Python 包 + CLI + R 对照 · zero-dep Python package + CLI + R reference | [medical-sample-size-calculator](https://github.com/871922384/medical-sample-size-calculator) |
 | AS241 样本量计算器 · AS241 sample-size calculators | 8 languages | [jikeyan.cn/calculators/](https://jikeyan.cn/calculators/) |
 | SCI 句型库 · SCI academic phrasebank | 8 languages | [jikeyan.cn/phrases/](https://jikeyan.cn/phrases/) |
 | 生物统计 R / Python / SPSS 实操决策指南 · Clinical biostatistics decision guides | 400 页 · 50 guides × 8 languages | [jikeyan.cn/biostatistics/](https://jikeyan.cn/biostatistics/) · [English](https://jikeyan.cn/en/biostatistics/) |
 | DOAJ + OpenAlex 开源医学期刊库 · Open-access medical journals directory | 7,500 本 + 41 学科聚合 · 7,500 journals + 41 subject aggregates | [jikeyan.cn/journals/](https://jikeyan.cn/journals/) · [English](https://global.jikeyan.cn/en/journals/) |
 | 120 术语八语种生物统计术语库 · 120-term 8-language biostatistics glossary | 968 页 · 120 terms × 8 languages + 8 index pages | [jikeyan.cn/glossary/](https://jikeyan.cn/glossary/) · [English](https://global.jikeyan.cn/en/glossary/) |
 | 2027 十二国 × 21 班制 × 8 语种节假日重叠 `.ics` 矩阵 · 2027 12-country × 21-pattern × 8-language holiday-overlap matrix | 2,016 页 · 12 countries × 21 patterns × 8 languages | [jipaiban.junshian.cn/calendars-2027/](https://jipaiban.junshian.cn/calendars-2027/) · [/en/](https://jipaiban.junshian.cn/calendars-2027/en/) |
+| 2027 逐月可打印排班日历 · 2027 monthly printable shift calendars | 2,016 页 · 12 months × 21 patterns × 8 languages | [jipaiban.junshian.cn/calendars-2027/month/2027-01/](https://jipaiban.junshian.cn/calendars-2027/month/2027-01/) |
 | 国家索引页 · Country index pages | 96 页 · 12 countries × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) 等 · and the other 11 countries |
 | 24 类全球倒班职业指南 · 24 global shift-work careers | 256 页 · 192 guides + 8 index + 56 category pages | [jipaiban.junshian.cn/careers/](https://jipaiban.junshian.cn/careers/) · [English](https://jipaiban.junshian.cn/en/careers/) |
-| 倒班站总页数 · Total jipaiban pages | **2,734**（2,016 + 96 + 192 + 8 + 56 + 366 保留旧工具页） · 2,734 pages | Wave-17 后实测 · measured after Wave-17 |
+| 倒班站总页数 · Total jipaiban pages | **4,846**（2,016 年度矩阵 + 2,016 逐月页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引） · 4,846 pages | Wave-18 后实测 · measured after Wave-18 |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
 - 生物统计指南给前提条件、代码与结果句，不给诊断结论；所有数字须用自己的数据重跑。 The biostatistics guides give assumptions, code and reporting sentences, not diagnostic conclusions; every number must be re-run on your own data.
@@ -153,6 +156,26 @@ npx -y github:871922384/jikeyan-research-mcp
 - [awesome-shift-work-schedules-and-ics-templates](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 套全球倒班 `.csv` / `.ics` 模板、2,016 页 2027 节假日重叠矩阵、96 个国家索引页、24 类职业指南与 `generate_shift_cycle` 工具说明。 Eight global shift `.csv` / `.ics` templates, the 2,016-page 2027 holiday-overlap matrix, 96 country indexes, 24 career guides and the `generate_shift_cycle` tool.
 
 以上两份仓库与本仓库互为反向链接：本仓库提供可下载模板文件，两份 Awesome 仓库提供目录、选取标准与在线入口。 The three repositories link back to each other: this one holds the downloadable template files, the two Awesome repositories hold the directory, selection criteria and online entry points.
+
+### 开源生态仓库 · Open-source ecosystem repositories
+
+11 个公开仓库全部免账号使用，并各自写明适用范围。四个线上站点合计 **129,536 条 8 语种可索引 URL**。
+
+All 11 public repositories are free to use without an account, and each states its own scope. The four live sites publish **129,536 indexable URLs across 8 languages**.
+
+| 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
+| --- | --- | --- |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.2.0` | 12 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集 · 12 no-auth MCP tools + 8 CC-BY-4.0 datasets |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.0.0` | 5 个跨平台 Agent 技能 · 5 cross-platform agent skills |
+| [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 本 DOAJ + OpenAlex 生物医学 OA 期刊，41 学科 · 7,500 OA journals across 41 subjects |
+| [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 类出版级图表：零依赖 Python SVG CLI + 12 份 R + 12 份 Python 模板 · 12 figure types with three implementations |
+| [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 个临床样本量与效能公式，零依赖 Python 包 + CLI + R 对照 · 15 formulas, zero-dep Python package + CLI + R reference |
+| [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) | `v1.0.0` | 6 套规范 204 条双语清单 + 49 统计规则 + 120 术语 + 128 SCI 句型 + 8 方案蓝图 · 204 bilingual checklist items plus rules, terms, phrases and blueprints |
+| [`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli) | `v1.0.0` | 零依赖 DOI / PMID / PMCID 互查 + BibTeX/RIS + 合法 OA 检索 · zero-dep DOI/PMID/PMCID lookup, BibTeX/RIS and lawful OA search |
+| [`global-shift-calendars-2027-ics`](https://github.com/871922384/global-shift-calendars-2027-ics) | `v1.0.0` | 273 份 RFC 5545 2027 倒班 `.ics` + 24 职业 + Python CLI · 273 RFC 5545 2027 calendars, 24 careers and a Python CLI |
+| [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、4,846 页 2027 日历矩阵、国家索引与职业指南 · shift templates and the 4,846-page 2027 matrix |
+| [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
 
 ## 官方产品 · Official products
 
