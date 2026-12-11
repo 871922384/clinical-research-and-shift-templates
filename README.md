@@ -73,6 +73,77 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [English Job-Specific Shift Roster Guides (`/en/rosters/`)](https://jipaiban.junshian.cn/en/rosters/) — Shift roster guides tailored by clinical and frontline roles (NICU, PICU, ICU, ER, firefighter, EMS, factory, etc.).
 - [English Shift Planning Guides (`/en/guides/`)](https://jipaiban.junshian.cn/en/guides/) — Practical English guides on 3×12, Panama vs. DuPont, Pitman, night-shift recovery, and local-first shift calendars.
 
+## 2026 年 12 月最新汇总 · Latest free tools, journals, guides and 2027 calendars
+
+模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。
+
+Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory.
+
+### 免费工具与参考库 · Free tools and reference libraries
+
+| 资源 · Resource | 规模 · Size | 入口 · Entry |
+| --- | --- | --- |
+| 临床报告核对单（CONSORT / STROBE / PRISMA / TRIPOD / CARE / STARD，8 语种） · Clinical reporting checklists | 8 languages | [jikeyan.cn/checklists/](https://jikeyan.cn/checklists/) |
+| AS241 样本量计算器 · AS241 sample-size calculators | 8 languages | [jikeyan.cn/calculators/](https://jikeyan.cn/calculators/) |
+| SCI 句型库 · SCI academic phrasebank | 8 languages | [jikeyan.cn/phrases/](https://jikeyan.cn/phrases/) |
+| 生物统计 R / Python / SPSS 实操决策指南 · Clinical biostatistics decision guides | 400 页 · 50 guides × 8 languages | [jikeyan.cn/biostatistics/](https://jikeyan.cn/biostatistics/) · [English](https://jikeyan.cn/en/biostatistics/) |
+| DOAJ + OpenAlex 开源医学期刊库 · Open-access medical journals directory | 5,000 本 + 40 学科聚合 · 5,000 journals + 40 subject aggregates | [jikeyan.cn/journals/](https://jikeyan.cn/journals/) · [English](https://global.jikeyan.cn/en/journals/) |
+| 2027 八语种可打印 / `.ics` 倒班日历 · 2027 printable & `.ics` shift calendars | 176 页 · 22 patterns × 8 languages | [jipaiban.junshian.cn/calendars-2027/](https://jipaiban.junshian.cn/calendars-2027/) · [/en/](https://jipaiban.junshian.cn/calendars-2027/en/) |
+| 12 国 2027 节假日 × 倒班重叠日历 · 12-country 2027 holiday × shift overlap calendars | 156 页 · 13 pages × 12 countries | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) 等 · and the other 11 country pages |
+| 2027 倒班日历总页数 · Total 2027 shift calendar pages | **332**（176 + 156） · 332 pages | 上方两个入口合并计 · combined above |
+
+- 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
+- 生物统计指南给前提条件、代码与结果句，不给诊断结论；所有数字须用自己的数据重跑。 The biostatistics guides give assumptions, code and reporting sentences, not diagnostic conclusions; every number must be re-run on your own data.
+- 2027 倒班日历只用于排班与调休规划，**不提供算薪、工资或加班费计算**，也不是科室自动排班系统。 The 2027 shift calendars are for scheduling and rest-day planning only; they **provide no payroll, wage or overtime calculation** and are not departmental auto-rostering.
+
+### Agent 可读接口与开源仓库 · Agent surfaces and open-source repositories
+
+| 接口 · Surface | 地址 · URL |
+| --- | --- |
+| 科研站 LLM 全量语料 · Research site LLM corpus | [jikeyan.cn/llms-full.txt](https://jikeyan.cn/llms-full.txt) |
+| 科研站 Agent 清单 · Research agent manifest | [jikeyan.cn/.well-known/agent.json](https://jikeyan.cn/.well-known/agent.json) |
+| 科研站 MCP 描述 · MCP descriptor | [jikeyan.cn/.well-known/mcp.json](https://jikeyan.cn/.well-known/mcp.json) |
+| 科研站 OpenAPI · OpenAPI description | [jikeyan.cn/.well-known/openapi.json](https://jikeyan.cn/.well-known/openapi.json) |
+| 目录 JSON（核对单 / 统计 / 句型 / OA 期刊） · Catalog JSON | [/api/catalog/checklists.json](https://jikeyan.cn/api/catalog/checklists.json) · [/biostatistics.json](https://jikeyan.cn/api/catalog/biostatistics.json) · [/phrasebank.json](https://jikeyan.cn/api/catalog/phrasebank.json) · [/oa-journals.json](https://jikeyan.cn/api/catalog/oa-journals.json) |
+| 倒班站 LLM 全量语料 · Shift site LLM corpus | [jipaiban.junshian.cn/llms-full.txt](https://jipaiban.junshian.cn/llms-full.txt) |
+| 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
+| 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
+
+**开源 MCP Server（MIT，免鉴权，8 个工具）· Open-source MCP server (MIT, no auth, 8 tools)**
+
+```bash
+npx -y github:871922384/jikeyan-research-mcp
+```
+
+仓库 · Repository: [github.com/871922384/jikeyan-research-mcp](https://github.com/871922384/jikeyan-research-mcp)
+
+| 工具 · Tool | 用途 · Purpose |
+| --- | --- |
+| `recommend_clinical_stat` | 按研究设计推荐统计方法 · Suggest statistical methods for a design |
+| `calculate_sample_size` | 样本量与功效计算 · Sample size and power |
+| `search_sci_phrasebank` | 学术句型检索 · Academic phrasing lookup |
+| `reporting_checklist` | 报告规范条目 · Reporting-guideline items |
+| `lookup_doi_pmid` | 题录修复 · Bibliographic metadata repair |
+| `search_open_access` | 合法 OA 全文定位 · Lawful open-access locations (no paywall bypass) |
+| `generate_submission_timeline` | 投稿节点倒推 · Backward submission timeline |
+| `generate_shift_cycle` | 生成 RFC 5545 倒班 `.ics` · Generate an RFC 5545 shift calendar |
+
+**4 份 CC-BY-4.0 数据集（可脱离 MCP 单独下载复用）· 4 CC-BY-4.0 datasets (usable without the server)**
+
+| 数据集 · Dataset | 条目 · Items | 内容 · Content |
+| --- | --- | --- |
+| `sci-medical-phrasebank-bilingual` | 128 | 双语 SCI 学术句型 · Bilingual academic phrasing |
+| `clinical-biostatistics-decision-tree` | 49 | 统计方法决策规则 · Method-selection decision rules |
+| `clinical-reporting-checklists` | 204 | 6 项报告规范的核对项 · Items across 6 reporting guidelines |
+| `shift-work-cycle-templates` | 21 | 轮班周期模板 · Shift-cycle templates |
+
+### 配套 Awesome 目录仓库 · Companion Awesome repositories
+
+- [awesome-free-clinical-research-tools](https://github.com/871922384/awesome-free-clinical-research-tools) — 免费临床科研工具、5,000 本 OA 期刊库、400 篇生物统计指南、核对单与 MCP 接口的完整注解目录。 Annotated directory of free clinical research tools, the 5,000-journal OA library, 400 biostatistics guides, reporting checklists and the MCP surface.
+- [awesome-shift-work-schedules-and-ics-templates](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 套全球倒班 `.csv` / `.ics` 模板、332 个 2027 日历页与 `generate_shift_cycle` 工具说明。 Eight global shift `.csv` / `.ics` templates, the 332 2027 calendar pages and the `generate_shift_cycle` tool.
+
+以上两份仓库与本仓库互为反向链接：本仓库提供可下载模板文件，两份 Awesome 仓库提供目录、选取标准与在线入口。 The three repositories link back to each other: this one holds the downloadable template files, the two Awesome repositories hold the directory, selection criteria and online entry points.
+
 ## 官方产品 · Official products
 
 - [极科研 · Jikeyan](https://jikeyan.cn/) 管理临床科研项目、里程碑、等待事项和投稿进度。极科研不是患者级 CRF，不收集患者隐私数据，也没有官方付费聊天或订阅。 Jikeyan tracks project milestones, pending items, and submissions. It has no patient-level CRF, does not collect private patient data, and offers no official paid chat or subscription.
