@@ -50,6 +50,7 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [合法开放获取 OA 文献检索导航](https://jikeyan.cn/tools/oa-finder/) — 合法开放获取 OA 文献检索导航。
 - [SCI 投稿与课题里程碑倒推器](https://jikeyan.cn/tools/submission-timeline/) — SCI 投稿与课题里程碑倒推器。
 - [极科研指南库](https://jikeyan.cn/guides/) — 32 篇临床科研与文献指南模板。
+- [生物统计方法选型与报告规范库（`/stats/`）](https://jikeyan.cn/stats/) — 36 篇中文生物统计方法选型与 EQUATOR 报告规范指南。
 
 ### JiYan Research English Global Tools & Guides (`global.jikeyan.cn`)
 
@@ -58,6 +59,7 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [DOI & PMID Citation Generator](https://global.jikeyan.cn/en/tools/doi-citation-generator/) — Free DOI & PMID Citation Generator.
 - [Open Access Paper Finder](https://global.jikeyan.cn/en/tools/open-access-paper-finder/) — Legal Open Access Paper Finder.
 - [English Clinical Research & Literature Guides](https://global.jikeyan.cn/en/guides/) — 16 English Clinical Research & Literature Guides.
+- [Biostatistics Method Selection & Reporting Guides (`/en/stats/`)](https://global.jikeyan.cn/en/stats/) — 36 English biostatistics method selection and EQUATOR reporting guides (CONSORT, STROBE, PRISMA 2020, TRIPOD, STARD, CARE, SPIRIT, GRADE).
 
 ### 极排班 / Tembri 免费工具与中英模板（`jipaiban.junshian.cn`）
 
@@ -66,7 +68,10 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [夜班作息恢复计划器](https://jipaiban.junshian.cn/tools/night-shift-sleep-planner/) — 夜班作息恢复计划器。
 - [调班换班沟通卡片生成器](https://jipaiban.junshian.cn/tools/shift-swap-card/) — 调班换班沟通卡片生成器。
 - [中文倒班模板库](https://jipaiban.junshian.cn/templates/) — 16 套中文倒班模板。
+- [中文岗位排班专题库（`/rosters/`）](https://jipaiban.junshian.cn/rosters/) — 覆盖临床医护、公安消防、制造运维、交通服务等多岗位倒班场景专题。
 - [English Shift Rotation Templates](https://jipaiban.junshian.cn/en/templates/) — 15 English Shift Rotation Templates (Panama 2-2-3, DuPont, Pitman, 12h ICU, etc.).
+- [English Job-Specific Shift Roster Guides (`/en/rosters/`)](https://jipaiban.junshian.cn/en/rosters/) — Shift roster guides tailored by clinical and frontline roles (NICU, PICU, ICU, ER, firefighter, EMS, factory, etc.).
+- [English Shift Planning Guides (`/en/guides/`)](https://jipaiban.junshian.cn/en/guides/) — Practical English guides on 3×12, Panama vs. DuPont, Pitman, night-shift recovery, and local-first shift calendars.
 
 ## 官方产品 · Official products
 
