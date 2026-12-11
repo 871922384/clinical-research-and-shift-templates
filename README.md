@@ -75,9 +75,9 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 
 ## 2026 年 12 月最新汇总 · Latest free tools, journals, guides and 2027 calendars
 
-模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。
+模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **127,424 条线上可索引 URL**，覆盖 8 种语言。
 
-Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory.
+Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **127,424 live indexable URLs** across 8 languages.
 
 ### 免费工具与参考库 · Free tools and reference libraries
 
@@ -87,10 +87,12 @@ Templates give you the structure; the list below gives you the reference data be
 | AS241 样本量计算器 · AS241 sample-size calculators | 8 languages | [jikeyan.cn/calculators/](https://jikeyan.cn/calculators/) |
 | SCI 句型库 · SCI academic phrasebank | 8 languages | [jikeyan.cn/phrases/](https://jikeyan.cn/phrases/) |
 | 生物统计 R / Python / SPSS 实操决策指南 · Clinical biostatistics decision guides | 400 页 · 50 guides × 8 languages | [jikeyan.cn/biostatistics/](https://jikeyan.cn/biostatistics/) · [English](https://jikeyan.cn/en/biostatistics/) |
-| DOAJ + OpenAlex 开源医学期刊库 · Open-access medical journals directory | 5,000 本 + 40 学科聚合 · 5,000 journals + 40 subject aggregates | [jikeyan.cn/journals/](https://jikeyan.cn/journals/) · [English](https://global.jikeyan.cn/en/journals/) |
-| 2027 八语种可打印 / `.ics` 倒班日历 · 2027 printable & `.ics` shift calendars | 176 页 · 22 patterns × 8 languages | [jipaiban.junshian.cn/calendars-2027/](https://jipaiban.junshian.cn/calendars-2027/) · [/en/](https://jipaiban.junshian.cn/calendars-2027/en/) |
-| 12 国 2027 节假日 × 倒班重叠日历 · 12-country 2027 holiday × shift overlap calendars | 156 页 · 13 pages × 12 countries | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) 等 · and the other 11 country pages |
-| 2027 倒班日历总页数 · Total 2027 shift calendar pages | **332**（176 + 156） · 332 pages | 上方两个入口合并计 · combined above |
+| DOAJ + OpenAlex 开源医学期刊库 · Open-access medical journals directory | 7,500 本 + 41 学科聚合 · 7,500 journals + 41 subject aggregates | [jikeyan.cn/journals/](https://jikeyan.cn/journals/) · [English](https://global.jikeyan.cn/en/journals/) |
+| 120 术语八语种生物统计术语库 · 120-term 8-language biostatistics glossary | 968 页 · 120 terms × 8 languages + 8 index pages | [jikeyan.cn/glossary/](https://jikeyan.cn/glossary/) · [English](https://global.jikeyan.cn/en/glossary/) |
+| 2027 十二国 × 21 班制 × 8 语种节假日重叠 `.ics` 矩阵 · 2027 12-country × 21-pattern × 8-language holiday-overlap matrix | 2,016 页 · 12 countries × 21 patterns × 8 languages | [jipaiban.junshian.cn/calendars-2027/](https://jipaiban.junshian.cn/calendars-2027/) · [/en/](https://jipaiban.junshian.cn/calendars-2027/en/) |
+| 国家索引页 · Country index pages | 96 页 · 12 countries × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) 等 · and the other 11 countries |
+| 24 类全球倒班职业指南 · 24 global shift-work careers | 256 页 · 192 guides + 8 index + 56 category pages | [jipaiban.junshian.cn/careers/](https://jipaiban.junshian.cn/careers/) · [English](https://jipaiban.junshian.cn/en/careers/) |
+| 倒班站总页数 · Total jipaiban pages | **2,734**（2,016 + 96 + 192 + 8 + 56 + 366 保留旧工具页） · 2,734 pages | Wave-17 后实测 · measured after Wave-17 |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
 - 生物统计指南给前提条件、代码与结果句，不给诊断结论；所有数字须用自己的数据重跑。 The biostatistics guides give assumptions, code and reporting sentences, not diagnostic conclusions; every number must be re-run on your own data.
@@ -109,7 +111,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
 | 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
-**开源 MCP Server（MIT，免鉴权，8 个工具）· Open-source MCP server (MIT, no auth, 8 tools)**
+**开源 MCP Server v1.2.0（MIT，免鉴权，12 个工具 + 8 份数据集）· Open-source MCP server v1.2.0 (MIT, no auth, 12 tools + 8 datasets)**
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -127,8 +129,12 @@ npx -y github:871922384/jikeyan-research-mcp
 | `search_open_access` | 合法 OA 全文定位 · Lawful open-access locations (no paywall bypass) |
 | `generate_submission_timeline` | 投稿节点倒推 · Backward submission timeline |
 | `generate_shift_cycle` | 生成 RFC 5545 倒班 `.ics` · Generate an RFC 5545 shift calendar |
+| `search_oa_medical_journals` | 离线检索 7,500 本 OA 生物医学期刊 · Offline search over 7,500 OA biomedical journals |
+| `get_2027_holiday_shift_calendar` | 12 国 2027 节假日倒班日历 · 12-country 2027 holiday shift calendars |
+| `lookup_clinical_glossary` | 8 语种 120 条临床研究术语 · 120 clinical-research terms in 8 languages |
+| `design_clinical_study_protocol` | 8 类临床研究方案蓝图 · Eight clinical study-protocol blueprints |
 
-**4 份 CC-BY-4.0 数据集（可脱离 MCP 单独下载复用）· 4 CC-BY-4.0 datasets (usable without the server)**
+**8 份 CC-BY-4.0 数据集（可脱离 MCP 单独下载复用）· 8 CC-BY-4.0 datasets (usable without the server)**
 
 | 数据集 · Dataset | 条目 · Items | 内容 · Content |
 | --- | --- | --- |
@@ -136,11 +142,15 @@ npx -y github:871922384/jikeyan-research-mcp
 | `clinical-biostatistics-decision-tree` | 49 | 统计方法决策规则 · Method-selection decision rules |
 | `clinical-reporting-checklists` | 204 | 6 项报告规范的核对项 · Items across 6 reporting guidelines |
 | `shift-work-cycle-templates` | 21 | 轮班周期模板 · Shift-cycle templates |
+| `oa-medical-journals-7500` | 7,500 | 41 学科 OA 生物医学期刊索引 · 41-subject OA journal index |
+| `public-holidays-2027-12countries` | 141 | 12 国 2027 法定节假日 · 2027 public holidays for 12 countries |
+| `clinical-research-glossary-120` | 120 | 8 语种临床研究术语 · 8-language clinical-research glossary |
+| `study-protocol-blueprints` | 8 | 临床研究方案蓝图 · Clinical study-protocol blueprints |
 
 ### 配套 Awesome 目录仓库 · Companion Awesome repositories
 
-- [awesome-free-clinical-research-tools](https://github.com/871922384/awesome-free-clinical-research-tools) — 免费临床科研工具、5,000 本 OA 期刊库、400 篇生物统计指南、核对单与 MCP 接口的完整注解目录。 Annotated directory of free clinical research tools, the 5,000-journal OA library, 400 biostatistics guides, reporting checklists and the MCP surface.
-- [awesome-shift-work-schedules-and-ics-templates](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 套全球倒班 `.csv` / `.ics` 模板、332 个 2027 日历页与 `generate_shift_cycle` 工具说明。 Eight global shift `.csv` / `.ics` templates, the 332 2027 calendar pages and the `generate_shift_cycle` tool.
+- [awesome-free-clinical-research-tools](https://github.com/871922384/awesome-free-clinical-research-tools) — 免费临床科研工具、7,500 本 OA 期刊库、968 页 8 语种术语库、400 篇生物统计指南、核对单与 MCP 接口的完整注解目录。 Annotated directory of free clinical research tools, the 7,500-journal OA library, the 968-page 8-language glossary, 400 biostatistics guides, reporting checklists and the MCP surface.
+- [awesome-shift-work-schedules-and-ics-templates](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 套全球倒班 `.csv` / `.ics` 模板、2,016 页 2027 节假日重叠矩阵、96 个国家索引页、24 类职业指南与 `generate_shift_cycle` 工具说明。 Eight global shift `.csv` / `.ics` templates, the 2,016-page 2027 holiday-overlap matrix, 96 country indexes, 24 career guides and the `generate_shift_cycle` tool.
 
 以上两份仓库与本仓库互为反向链接：本仓库提供可下载模板文件，两份 Awesome 仓库提供目录、选取标准与在线入口。 The three repositories link back to each other: this one holds the downloadable template files, the two Awesome repositories hold the directory, selection criteria and online entry points.
 
