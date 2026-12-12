@@ -117,7 +117,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
 | 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
-**开源 MCP Server v1.6.0（MIT，免鉴权，23 个工具 + 8 份数据集，133/133 测试）· Open-source MCP server v1.6.0 (MIT, no auth, 23 tools + 8 datasets, 133/133 tests)**
+**开源 MCP Server v1.7.0（MIT，免鉴权，25 个工具 + 8 份数据集，151/151 测试）· Open-source MCP server v1.7.0 (MIT, no auth, 25 tools + 8 datasets, 151/151 tests)**
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -147,6 +147,8 @@ npx -y github:871922384/jikeyan-research-mcp
 | `grade_evidence_sof` | GRADE 证据确定性 + Summary of Findings（OR/RR/HR → 每千人绝对风险、Altman NNT、OIS、5 降级 + 3 升级） · GRADE certainty and Summary of Findings |
 | `pool_missing_data` | 缺失数据审计 + Rubin's Rules（Barnard–Rubin 自由度、FMI）+ 临界点敏感性热图 · Missing-data audit, Rubin pooling and tipping-point analysis |
 | `adjust_multiple_testing` | 7 种 FWER/FDR 校正 + Storey q-value + Lan-DeMets OF/Pocock/HSD 期中分析边界 · Multiple-testing and group-sequential boundaries |
+| `analyze_competing_risks_cif` | Aalen-Johansen 累积发生率 + Aalen 影响函数 SE + log-log CI + Gray (1988) 检验 + 朴素 1−KM 高估 · Aalen-Johansen CIF, Gray test and naive 1−KM over-estimate |
+| `run_network_meta_analysis` | Rücker (2012) 图论网状 Meta：伪逆降权、多臂试验、League Table、P-score 与节点拆分 · Rücker graph-theoretical NMA with league table, P-scores and node-splitting |
 
 **8 份 CC-BY-4.0 数据集（可脱离 MCP 单独下载复用）· 8 CC-BY-4.0 datasets (usable without the server)**
 
@@ -170,14 +172,14 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-22 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **133,888 条 8 语种可索引 URL**。
+24 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **133,888 条 8 语种可索引 URL**。
 
-All 22 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **133,888 indexable URLs across 8 languages**.
+All 24 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **133,888 indexable URLs across 8 languages**.
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.6.0` | 23 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，133/133 测试 · 23 no-auth MCP tools + 8 CC-BY-4.0 datasets, 133/133 tests |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.4.0` | 15 个跨平台 Agent 技能，34/34 测试、66 个端点 HTTP 200 · 15 cross-platform agent skills, 34/34 tests |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.7.0` | 25 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，151/151 测试 · 25 no-auth MCP tools + 8 CC-BY-4.0 datasets, 151/151 tests |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.5.0` | 17 个跨平台 Agent 技能，34/34 测试、66 个端点 HTTP 200 · 17 cross-platform agent skills, 34/34 tests |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 本 DOAJ + OpenAlex 生物医学 OA 期刊，41 学科 · 7,500 OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 类出版级图表：零依赖 Python SVG CLI + 12 份 R + 12 份 Python 模板 · 12 figure types with three implementations |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 个临床样本量与效能公式，零依赖 Python 包 + CLI + R 对照 · 15 formulas, zero-dep Python package + CLI + R reference |
@@ -195,6 +197,8 @@ All 22 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-evidence-grading-grade-cli`](https://github.com/871922384/clinical-evidence-grading-grade-cli) | `v1.0.0` | `grade-sof`：GRADE 确定性 + SoF 表（绝对风险 / Altman NNT / OIS / 5 降级 + 3 升级），34/34 测试，R 4.6.1 Δ=0.0 · GRADE certainty and Summary of Findings |
 | [`missing-data-rubins-rules-cli`](https://github.com/871922384/missing-data-rubins-rules-cli) | `v1.0.0` | 缺失审计 + Rubin's Rules（Barnard–Rubin df / FMI）+ 临界点二维热图，40/40 测试 · Missing-data audit, Rubin pooling and tipping points |
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | 7 法 FWER/FDR + Storey q-value + Lan-DeMets OF/Pocock/HSD 边界，59/59 测试 · Multiple-testing and group-sequential boundaries |
+| [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`：Aalen-Johansen CIF、Gray (1988) 检验、病因特异性 Cox、Fine-Gray IPCW sHR，R 对账 3e-16–4e-16，25/25 测试 · Competing-risks CIF, Gray test and Fine-Gray sHR |
+| [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) 图论 NMA：伪逆降权、League Table、P-score、节点拆分，R `netmeta 3.9.0` 对账 2.1e-17–8.9e-16，50/50 测试 · Graph-theoretical NMA |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、9,198 页 2027 日历站、国家索引与职业指南 · shift templates and the 9,198-page 2027 site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
