@@ -75,9 +75,9 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 
 ## 2026 年 12 月最新汇总 · Latest free tools, journals, guides and 2027 calendars
 
-模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **133,888 条线上可索引 URL**，覆盖 8 种语言；其中倒班站 **9,198 页**。
+模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **3,357,424 条线上可索引 URL**（唯一规范 URL 1,736,867，较冷启动 776 URL 扩容 4,326 倍），覆盖 8 种语言；其中倒班站 **116,300 页**（107,102 条 Go SSR 排班 URL + 9,198 条静态页）。
 
-Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **133,888 live indexable URLs** across 8 languages; the shift site alone is **9,198 pages**.
+Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **3,357,424 live indexable URLs** across 8 languages (1,736,867 unique canonical URLs, 4,326× the 776-URL cold start); the shift site alone is **116,300 pages** (107,102 SSR shift URLs + 9,198 static pages).
 
 ### 免费工具与参考库 · Free tools and reference libraries
 
@@ -96,9 +96,14 @@ Templates give you the structure; the list below gives you the reference data be
 | 国家索引页 · Country index pages | 96 页 · 12 countries × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) 等 · and the other 11 countries |
 | 24 类全球倒班职业指南 · 24 global shift-work careers | 256 页 · 192 guides + 8 index + 56 category pages | [jipaiban.junshian.cn/careers/](https://jipaiban.junshian.cn/careers/) · [English](https://jipaiban.junshian.cn/en/careers/) |
 | 班制两两对比矩阵 · Pairwise shift-pattern comparisons | 1,688 页 · 210 pairs × 8 languages + 8 index pages | [jipaiban.junshian.cn/compare/](https://jipaiban.junshian.cn/compare/) · [/en/compare/](https://jipaiban.junshian.cn/en/compare/) |
-| 2027 单节假日值班矩阵 · 2027 single-holiday duty matrix | 1,128 页 · 141 holidays × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/holiday/](https://jipaiban.junshian.cn/calendars-2027/country/china/holiday/) |
+| 2027 单节假日值班矩阵 · 2027 single-holiday duty matrix | 1,128 页 · 141 holidays × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) · [shift hub](https://jipaiban.junshian.cn/en/shift-hub/) |
 | 职业 × 班制适配页 · Career × pattern fit pages | 1,536 页 · 24 careers × 8 patterns × 8 languages | [jipaiban.junshian.cn/careers/icu-nurse/two-shift-12h-2on2off/](https://jipaiban.junshian.cn/careers/icu-nurse/two-shift-12h-2on2off/) · [/en/careers/](https://jipaiban.junshian.cn/en/careers/) |
-| 倒班站总页数 · Total jipaiban pages | **9,198**（2,016 年度矩阵 + 2,016 逐月页 + 1,680 班制对比页 + 1,128 单节假日值班矩阵页 + 1,536 职业 × 班制适配页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页） · 9,198 pages | Wave-21 后实测 · measured after Wave-21 |
+| 倒班站总页数 · Total jipaiban pages | **116,300**（107,102 条 Go SSR 排班 URL + 2,016 年度矩阵 + 2,016 逐月页 + 1,680 班制对比页 + 1,128 单节假日值班矩阵页 + 1,536 职业 × 班制适配页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页） · 116,300 pages | Wave-23/24 后实测 · measured after Wave-23/24 |
+| NLM MeSH 检索词库 · NLM MeSH vocabulary | **30,956** 条 · terms | [jikeyan.cn/mesh/](https://jikeyan.cn/mesh/) · [English](https://global.jikeyan.cn/en/mesh/) |
+| DOAJ + OpenAlex OA 期刊目录 · OA journal directory | **27,063** 本 · titles | [jikeyan.cn/oa-directory/](https://jikeyan.cn/oa-directory/) · [English](https://global.jikeyan.cn/en/oa-directory/) |
+| 开放获取文献库 · Open-access paper library | **120,000** 篇 × 8 语种 · papers × 8 languages | [jikeyan.cn/oa-papers/](https://jikeyan.cn/oa-papers/) · [English](https://global.jikeyan.cn/en/oa-papers/) |
+| 动态 `.ics` 引擎入口 · Dynamic `.ics` engine | 107,102 条排班 URL · shift URLs | [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/) |
+| 官方 PyPI 包 · Official PyPI packages | 4 个 · `pip install` | `medical-sample-size-calculator` · `pubmed-doi-open-access-cli` · `clinical-figures` · `meta-analysis-calculator-cli` |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
 - 生物统计指南给前提条件、代码与结果句，不给诊断结论；所有数字须用自己的数据重跑。 The biostatistics guides give assumptions, code and reporting sentences, not diagnostic conclusions; every number must be re-run on your own data.
@@ -111,7 +116,9 @@ Templates give you the structure; the list below gives you the reference data be
 | 科研站 LLM 全量语料 · Research site LLM corpus | [jikeyan.cn/llms-full.txt](https://jikeyan.cn/llms-full.txt) |
 | 科研站 Agent 清单 · Research agent manifest | [jikeyan.cn/.well-known/agent.json](https://jikeyan.cn/.well-known/agent.json) |
 | 科研站 MCP 描述 · MCP descriptor | [jikeyan.cn/.well-known/mcp.json](https://jikeyan.cn/.well-known/mcp.json) |
-| 科研站 OpenAPI · OpenAPI description | [jikeyan.cn/.well-known/openapi.json](https://jikeyan.cn/.well-known/openapi.json) |
+| 科研站 OpenAPI · OpenAPI description | [jikeyan.cn/.well-known/openapi.json](https://jikeyan.cn/.well-known/openapi.json) · [global.jikeyan.cn/api/v1/openapi.json](https://global.jikeyan.cn/api/v1/openapi.json) |
+| MeSH / OA 目录 / 文献库入口 · MeSH, OA directory and paper library | [jikeyan.cn/mesh/](https://jikeyan.cn/mesh/) · [jikeyan.cn/oa-directory/](https://jikeyan.cn/oa-directory/) · [jikeyan.cn/oa-papers/](https://jikeyan.cn/oa-papers/) |
+| 动态 `.ics` 排班引擎 · Dynamic `.ics` shift engine | [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/) |
 | 目录 JSON（核对单 / 统计 / 句型 / OA 期刊） · Catalog JSON | [/api/catalog/checklists.json](https://jikeyan.cn/api/catalog/checklists.json) · [/biostatistics.json](https://jikeyan.cn/api/catalog/biostatistics.json) · [/phrasebank.json](https://jikeyan.cn/api/catalog/phrasebank.json) · [/oa-journals.json](https://jikeyan.cn/api/catalog/oa-journals.json) |
 | 倒班站 LLM 全量语料 · Shift site LLM corpus | [jipaiban.junshian.cn/llms-full.txt](https://jipaiban.junshian.cn/llms-full.txt) |
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
@@ -172,9 +179,9 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-24 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **133,888 条 8 语种可索引 URL**。
+24 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **3,357,424 条 8 语种可索引 URL**（唯一规范 URL 1,736,867）。
 
-All 24 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **133,888 indexable URLs across 8 languages**.
+All 24 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **3,357,424 indexable URLs across 8 languages** (1,736,867 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
@@ -200,7 +207,7 @@ All 24 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`：Aalen-Johansen CIF、Gray (1988) 检验、病因特异性 Cox、Fine-Gray IPCW sHR，R 对账 3e-16–4e-16，25/25 测试 · Competing-risks CIF, Gray test and Fine-Gray sHR |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) 图论 NMA：伪逆降权、League Table、P-score、节点拆分，R `netmeta 3.9.0` 对账 2.1e-17–8.9e-16，50/50 测试 · Graph-theoretical NMA |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
-| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、9,198 页 2027 日历站、国家索引与职业指南 · shift templates and the 9,198-page 2027 site |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、116,300 页 2027 日历站、国家索引与职业指南 · shift templates and the 116,300-page 2027 site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
 
 ## 官方产品 · Official products
