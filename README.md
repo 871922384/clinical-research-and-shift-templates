@@ -75,9 +75,9 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 
 ## 2026 年 12 月最新汇总 · Latest free tools, journals, guides and 2027 calendars
 
-模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **131,224 条线上可索引 URL**，覆盖 8 种语言；其中倒班站 **6,534 页**。
+模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **132,352 条线上可索引 URL**，覆盖 8 种语言；其中倒班站 **7,662 页**。
 
-Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **131,224 live indexable URLs** across 8 languages; the shift site alone is **6,534 pages**.
+Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **132,352 live indexable URLs** across 8 languages; the shift site alone is **7,662 pages**.
 
 ### 免费工具与参考库 · Free tools and reference libraries
 
@@ -96,7 +96,8 @@ Templates give you the structure; the list below gives you the reference data be
 | 国家索引页 · Country index pages | 96 页 · 12 countries × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) 等 · and the other 11 countries |
 | 24 类全球倒班职业指南 · 24 global shift-work careers | 256 页 · 192 guides + 8 index + 56 category pages | [jipaiban.junshian.cn/careers/](https://jipaiban.junshian.cn/careers/) · [English](https://jipaiban.junshian.cn/en/careers/) |
 | 班制两两对比矩阵 · Pairwise shift-pattern comparisons | 1,688 页 · 210 pairs × 8 languages + 8 index pages | [jipaiban.junshian.cn/compare/](https://jipaiban.junshian.cn/compare/) · [/en/compare/](https://jipaiban.junshian.cn/en/compare/) |
-| 倒班站总页数 · Total jipaiban pages | **6,534**（2,016 年度矩阵 + 2,016 逐月页 + 1,680 班制对比页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页） · 6,534 pages | Wave-19 后实测 · measured after Wave-19 |
+| 2027 单节假日值班矩阵 · 2027 single-holiday duty matrix | 1,128 页 · 141 holidays × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/holiday/](https://jipaiban.junshian.cn/calendars-2027/country/china/holiday/) |
+| 倒班站总页数 · Total jipaiban pages | **7,662**（2,016 年度矩阵 + 2,016 逐月页 + 1,680 班制对比页 + 1,128 单节假日值班矩阵页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页） · 7,662 pages | Wave-20 后实测 · measured after Wave-20 |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
 - 生物统计指南给前提条件、代码与结果句，不给诊断结论；所有数字须用自己的数据重跑。 The biostatistics guides give assumptions, code and reporting sentences, not diagnostic conclusions; every number must be re-run on your own data.
@@ -115,7 +116,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
 | 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
-**开源 MCP Server v1.4.0（MIT，免鉴权，17 个工具 + 8 份数据集，99/99 测试）· Open-source MCP server v1.4.0 (MIT, no auth, 17 tools + 8 datasets, 99/99 tests)**
+**开源 MCP Server v1.5.0（MIT，免鉴权，20 个工具 + 8 份数据集，114/114 测试）· Open-source MCP server v1.5.0 (MIT, no auth, 20 tools + 8 datasets, 114/114 tests)**
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -139,6 +140,9 @@ npx -y github:871922384/jikeyan-research-mcp
 | `design_clinical_study_protocol` | 8 类临床研究方案蓝图 · Eight clinical study-protocol blueprints |
 | `generate_clinical_table1` | 出版级 Table 1 基线表（SMD、缺失、Markdown/LaTeX） · Publication-ready Table 1 with SMD and export |
 | `evaluate_covariate_balance_psm` | PSM 协变量平衡诊断（SMD、方差比、Kish ESS） · Propensity-score balance diagnostics |
+| `run_clinical_regression` | Table 2 回归（OLS+VIF / Logistic / Zou 2004 Modified Poisson HC0/HC1，森林图） · Table 2 regression with forest plot |
+| `generate_rct_randomization` | 简单 / 变长区组 / 分层 / Pocock–Simon 最小化随机 + SHA-256 审计清单 · Randomization with SHA-256 audit manifests |
+| `evaluate_agreement_reliability` | κ / Gwet AC1 / 6 型 ICC / Lin's CCC / Bland–Altman / Cronbach α · Agreement and reliability statistics |
 
 **8 份 CC-BY-4.0 数据集（可脱离 MCP 单独下载复用）· 8 CC-BY-4.0 datasets (usable without the server)**
 
@@ -156,20 +160,20 @@ npx -y github:871922384/jikeyan-research-mcp
 ### 配套 Awesome 目录仓库 · Companion Awesome repositories
 
 - [awesome-free-clinical-research-tools](https://github.com/871922384/awesome-free-clinical-research-tools) — 免费临床科研工具、7,500 本 OA 期刊库、968 页 8 语种术语库、400 篇生物统计指南、核对单与 MCP 接口的完整注解目录。 Annotated directory of free clinical research tools, the 7,500-journal OA library, the 968-page 8-language glossary, 400 biostatistics guides, reporting checklists and the MCP surface.
-- [awesome-shift-work-schedules-and-ics-templates](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 套全球倒班 `.csv` / `.ics` 模板、2,016 页 2027 节假日重叠矩阵、1,680 页 210 对班制两两对比、96 个国家索引页、24 类职业指南与 `generate_shift_cycle` 工具说明。 Eight global shift `.csv` / `.ics` templates, the 2,016-page 2027 holiday-overlap matrix, 1,680 pairwise comparison pages, 96 country indexes, 24 career guides and the `generate_shift_cycle` tool.
+- [awesome-shift-work-schedules-and-ics-templates](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) — 8 套全球倒班 `.csv` / `.ics` 模板、2,016 页 2027 节假日重叠矩阵、2,016 页逐月班制页、1,680 页 210 对班制两两对比、1,128 页单节假日值班矩阵、96 个国家索引页、24 类职业指南与 `generate_shift_cycle` 工具说明。 Eight global shift `.csv` / `.ics` templates, the 2,016-page 2027 holiday-overlap matrix, 2,016 monthly pages, 1,680 pairwise comparison pages, 1,128 single-holiday duty-matrix pages, 96 country indexes, 24 career guides and the `generate_shift_cycle` tool.
 
 以上两份仓库与本仓库互为反向链接：本仓库提供可下载模板文件，两份 Awesome 仓库提供目录、选取标准与在线入口。 The three repositories link back to each other: this one holds the downloadable template files, the two Awesome repositories hold the directory, selection criteria and online entry points.
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-16 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **131,224 条 8 语种可索引 URL**。
+19 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **132,352 条 8 语种可索引 URL**。
 
-All 16 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **131,224 indexable URLs across 8 languages**.
+All 19 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **132,352 indexable URLs across 8 languages**.
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.4.0` | 17 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，99/99 测试 · 17 no-auth MCP tools + 8 CC-BY-4.0 datasets, 99/99 tests |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.2.0` | 10 个跨平台 Agent 技能，34/34 测试 · 10 cross-platform agent skills, 34/34 tests |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.5.0` | 20 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，114/114 测试 · 20 no-auth MCP tools + 8 CC-BY-4.0 datasets, 114/114 tests |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.3.0` | 12 个跨平台 Agent 技能，34/34 测试 · 12 cross-platform agent skills, 34/34 tests |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 本 DOAJ + OpenAlex 生物医学 OA 期刊，41 学科 · 7,500 OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 类出版级图表：零依赖 Python SVG CLI + 12 份 R + 12 份 Python 模板 · 12 figure types with three implementations |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 个临床样本量与效能公式，零依赖 Python 包 + CLI + R 对照 · 15 formulas, zero-dep Python package + CLI + R reference |
@@ -181,8 +185,11 @@ All 16 public ecosystem repositories are free to use without an account, and eac
 | [`survival-analysis-km-logrank-cli`](https://github.com/871922384/survival-analysis-km-logrank-cli) | `v1.0.0` | `surv-calc`：KM、log-rank、Cox、C-index 与 RMST · Kaplan-Meier, log-rank, Cox, C-index and RMST |
 | [`propensity-score-matching-cli`](https://github.com/871922384/propensity-score-matching-cli) | `v1.0.0` | `psm-calc`：倾向性评分匹配、IPTW、SMD/方差比平衡与 Love 图 · propensity-score matching, IPTW, balance diagnostics and Love plots |
 | [`clinical-table1-baseline-cli`](https://github.com/871922384/clinical-table1-baseline-cli) | `v1.0.0` | `table1-calc`：Table 1 基线表、SMD 与 6 种出版级导出 · Table 1 baselines, SMD and six publication-grade exports |
+| [`clinical-regression-models-cli`](https://github.com/871922384/clinical-regression-models-cli) | `v1.0.0` | `reg-table2`：Table 2 回归（OLS+VIF / Logistic / Modified Poisson）与森林图，277 项 R 对账 · Table 2 regression with forest plot, 277-item R reconciliation |
+| [`clinical-trial-randomization-cli`](https://github.com/871922384/clinical-trial-randomization-cli) | `v1.0.0` | `rct-rand`：简单 / 区组 / 分层 / 最小化随机 + SHA-256 防篡改 · Randomization with SHA-256 audit manifests |
+| [`clinical-agreement-reliability-cli`](https://github.com/871922384/clinical-agreement-reliability-cli) | `v1.0.0` | `agree-calc`：κ / Gwet AC1 / 6 型 ICC / Lin's CCC / Bland–Altman / Cronbach α，115 项 R 对账 · Agreement and reliability, 115-item R reconciliation |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
-| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、6,534 页 2027 日历站、国家索引与职业指南 · shift templates and the 6,534-page 2027 site |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、7,662 页 2027 日历站、国家索引与职业指南 · shift templates and the 7,662-page 2027 site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
 
 ## 官方产品 · Official products
