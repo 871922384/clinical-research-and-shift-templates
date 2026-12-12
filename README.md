@@ -114,7 +114,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
 | 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
-**开源 MCP Server v1.2.0（MIT，免鉴权，12 个工具 + 8 份数据集）· Open-source MCP server v1.2.0 (MIT, no auth, 12 tools + 8 datasets)**
+**开源 MCP Server v1.3.0（MIT，免鉴权，15 个工具 + 8 份数据集，85/85 测试）· Open-source MCP server v1.3.0 (MIT, no auth, 15 tools + 8 datasets, 85/85 tests)**
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -159,20 +159,23 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-11 个公开仓库全部免账号使用，并各自写明适用范围。四个线上站点合计 **129,536 条 8 语种可索引 URL**。
+14 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **129,536 条 8 语种可索引 URL**。
 
-All 11 public repositories are free to use without an account, and each states its own scope. The four live sites publish **129,536 indexable URLs across 8 languages**.
+All 14 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **129,536 indexable URLs across 8 languages**.
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.2.0` | 12 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集 · 12 no-auth MCP tools + 8 CC-BY-4.0 datasets |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.0.0` | 5 个跨平台 Agent 技能 · 5 cross-platform agent skills |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.3.0` | 15 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，85/85 测试 · 15 no-auth MCP tools + 8 CC-BY-4.0 datasets, 85/85 tests |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.1.0` | 8 个跨平台 Agent 技能 · 8 cross-platform agent skills |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 本 DOAJ + OpenAlex 生物医学 OA 期刊，41 学科 · 7,500 OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 类出版级图表：零依赖 Python SVG CLI + 12 份 R + 12 份 Python 模板 · 12 figure types with three implementations |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 个临床样本量与效能公式，零依赖 Python 包 + CLI + R 对照 · 15 formulas, zero-dep Python package + CLI + R reference |
 | [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) | `v1.0.0` | 6 套规范 204 条双语清单 + 49 统计规则 + 120 术语 + 128 SCI 句型 + 8 方案蓝图 · 204 bilingual checklist items plus rules, terms, phrases and blueprints |
 | [`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli) | `v1.0.0` | 零依赖 DOI / PMID / PMCID 互查 + BibTeX/RIS + 合法 OA 检索 · zero-dep DOI/PMID/PMCID lookup, BibTeX/RIS and lawful OA search |
 | [`global-shift-calendars-2027-ics`](https://github.com/871922384/global-shift-calendars-2027-ics) | `v1.0.0` | 273 份 RFC 5545 2027 倒班 `.ics` + 24 职业 + Python CLI · 273 RFC 5545 2027 calendars, 24 careers and a Python CLI |
+| [`meta-analysis-calculator-cli`](https://github.com/871922384/meta-analysis-calculator-cli) | `v1.0.0` | `meta-calc`：效应量合并、异质性、Egger、森林图与漏斗图 · pooled effects, heterogeneity, Egger and SVG plots |
+| [`diagnostic-test-accuracy-cli`](https://github.com/871922384/diagnostic-test-accuracy-cli) | `v1.0.0` | `dta-calc`：2×2 准确性、DeLong ROC、决策曲线与校准 · accuracy, DeLong ROC, DCA and calibration |
+| [`survival-analysis-km-logrank-cli`](https://github.com/871922384/survival-analysis-km-logrank-cli) | `v1.0.0` | `surv-calc`：KM、log-rank、Cox、C-index 与 RMST · Kaplan-Meier, log-rank, Cox, C-index and RMST |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、4,846 页 2027 日历矩阵、国家索引与职业指南 · shift templates and the 4,846-page 2027 matrix |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
