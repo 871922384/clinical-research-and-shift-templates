@@ -104,6 +104,9 @@ Templates give you the structure; the list below gives you the reference data be
 | 开放获取文献库 · Open-access paper library | **1,000,000** 篇 × 8 语种 · papers × 8 languages | [jikeyan.cn/oa-papers/](https://jikeyan.cn/oa-papers/) · [English](https://global.jikeyan.cn/en/oa-papers/) |
 | 动态 `.ics` 引擎入口 · Dynamic `.ics` engine | 609,758 条排班 URL · shift URLs | [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/) |
 | 官方 PyPI 包 · Official PyPI packages | 4 个 · `pip install` | `medical-sample-size-calculator` · `pubmed-doi-open-access-cli` · `clinical-figures` · `meta-analysis-calculator-cli` |
+| 在线科研工作台 · Global Research Workbench | 本地优先 · local-first | [global.jikeyan.cn/en/workbench/](https://global.jikeyan.cn/en/workbench/) · 学术 / LLM 双 BYOK |
+| 免费浏览器工具 · Free browser tools | 免登录 · no login | [文献筛选](https://global.jikeyan.cn/en/tools/screening-workbench/) · [CONSORT / STROBE 流程图](https://global.jikeyan.cn/en/tools/consort-flow-builder/) · [Table 1](https://global.jikeyan.cn/en/tools/table1-generator/) · [RoB 2 红绿灯](https://global.jikeyan.cn/en/tools/rob2-traffic-light/) · [剂量反应 / IC50](https://global.jikeyan.cn/en/tools/dose-response-ic50/) · [Bland–Altman](https://global.jikeyan.cn/en/tools/bland-altman-agreement/) |
+| 休假与值班公平抽签 · Fair leave and duty draw | 公开可复核 · auditable | [年假抽签](https://jipaiban.junshian.cn/tools/annual-leave-lottery/) · [通用抽签](https://jipaiban.junshian.cn/tools/lucky-draw/) · [公平值班抽签](https://jipaiban.junshian.cn/tools/fair-duty-draw/)（不算薪、不做科室自动排班 · no payroll, no auto-rostering） |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
 - 生物统计指南给前提条件、代码与结果句，不给诊断结论；所有数字须用自己的数据重跑。 The biostatistics guides give assumptions, code and reporting sentences, not diagnostic conclusions; every number must be re-run on your own data.
@@ -124,7 +127,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
 | 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
-**开源 MCP Server v1.9.0（MIT，免鉴权，31 个工具 + 8 份数据集，189/189 测试）· Open-source MCP server v1.9.0 (MIT, no auth, 31 tools + 8 datasets, 189/189 tests)**
+**开源 MCP Server v2.1.0（MIT，免鉴权，37 个工具 + 8 份数据集，220/220 测试；可选 Academic BYOK）· Open-source MCP server v2.1.0 (MIT, no auth, 37 tools + 8 datasets, 220/220 tests; optional Academic BYOK)**
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -165,6 +168,12 @@ npx -y github:871922384/jikeyan-research-mcp
 | `calculate_cluster_rct_icc` | 整群随机试验 ICC、设计效应与群校正的效能 / 样本量 · Cluster-RCT ICC and design effect |
 | `run_interrupted_time_series` | 分段 ITS（Durbin-Watson / Ljung-Box 诊断、Newey-West HAC、AR(1) GLS）与 CITS · Interrupted time series |
 | `run_nonparametric_clinical_test` | Mann-Whitney、符号秩、Kruskal-Wallis、Friedman 与精确分类检验，含 Hodges-Lehmann 区间 · Nonparametric and exact tests |
+| `search_multi_source_literature` | 一次查询五个公开文献源，按源计数并去重 · One query across five public registries with dedup |
+| `read_oa_paper_fulltext_slice` | 合法 OA 全文的分页 / 分章切片，标注来源与许可 · Lawful OA full-text slices with source and licence |
+| `explore_citation_graph` | 基于 OpenAlex 引文图的前向 / 后向引用 · Forward and backward citation neighbourhoods |
+| `verify_and_auto_cite` | 逐条核验参考文献并按指定格式生成引用 · Verify references and return formatted citations |
+| `search_clinical_trials_gov` | ClinicalTrials.gov v2 按病种 / 干预 / 分期 / 状态检索 · ClinicalTrials.gov v2 study search |
+| `get_academic_byok_status` | 检查本地是否配置可选 Academic BYOK 及各来源吞吐说明 · Report optional Academic BYOK status |
 
 **8 份 CC-BY-4.0 数据集（可脱离 MCP 单独下载复用）· 8 CC-BY-4.0 datasets (usable without the server)**
 
@@ -188,13 +197,13 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-40 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
+46 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
 
-All 40 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
+All 46 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.9.0` | 31 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，189/189 测试 · 31 no-auth MCP tools + 8 CC-BY-4.0 datasets, 189/189 tests |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v2.1.0` | 37 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，含多源文献检索、OA 全文切片与引文核验，可选 Academic BYOK，220/220 测试 · 37 no-auth MCP tools + 8 CC-BY-4.0 datasets, 220/220 tests |
 | [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.7.0` | 26 个跨平台 Agent 技能，33/33 + 1 live 测试、75 个端点 HTTP 200 · 26 cross-platform agent skills, 33/33 + 1 live tests |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 本 DOAJ + OpenAlex 生物医学 OA 期刊，41 学科 · 7,500 OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 类出版级图表：零依赖 Python SVG CLI + 12 份 R + 12 份 Python 模板 · 12 figure types with three implementations |
@@ -231,10 +240,16 @@ All 40 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-nonparametric-exact-tests-cli`](https://github.com/871922384/clinical-nonparametric-exact-tests-cli) | `v1.0.0` | `clinical-nonparam`：Mann-Whitney、符号秩、Kruskal-Wallis、Friedman、精确检验与 Hodges-Lehmann 区间，361/361 测试 · Nonparametric and exact tests |
 | [`clinical-bayesian-trial-design-cli`](https://github.com/871922384/clinical-bayesian-trial-design-cli) | `v1.0.0` | `clinical-bayes-trial`：Beta-Binomial 后验、PPoS、Simon 两阶段、BOIN 与 O'Hagan assurance，297/297 测试 · Bayesian trial design |
 | [`clinical-subgroup-interaction-forest-cli`](https://github.com/871922384/clinical-subgroup-interaction-forest-cli) | `v1.0.0` | `clinical-subgroup`：2×2 亚组效应、Cochran Q / Breslow-Day / Gail-Simon 交互检验、多重校正 p 值、臂 × 亚组回归与森林图 SVG，619/619 测试 · Subgroup interaction and forest plots |
+| [`clinical-causal-mediation-analysis-cli`](https://github.com/871922384/clinical-causal-mediation-analysis-cli) | `v1.0.0` | `clinical-mediation`：Imai–Keele–Tingley ACME/ADE 分解、Sobel / Aroian / Goodman 检验、中介-暴露交互、蒙特卡洛推断、IKY 敏感性分析与 SVG，352/352 测试 · Causal mediation analysis |
+| [`jikeyan-scholar-workbench`](https://github.com/871922384/jikeyan-scholar-workbench) | `v1.0.0` | 本地优先免鉴权科研工作台：多源检索、合法 OA 全文阅读、引文图、题录核验与本地 SQLite 项目库，295/295 测试 · Local-first research workbench |
+| [`dsh-jikeyan-scholar`](https://github.com/871922384/dsh-jikeyan-scholar) | `v1.0.0` | DeepSeek Harness 原生 Cordis 插件包：12 个免鉴权工具，零运行时依赖，79/79 测试 · DeepSeek Harness plugin with 12 tools |
+| [`jikeyan-plugin-codex`](https://github.com/871922384/jikeyan-plugin-codex) | `v1.0.0` | Codex / Claude Code / OpenClaw / Cursor / Windsurf / VS Code / A2A 多 harness 插件：8 个工作流技能，13/13 测试 · Multi-harness agent plugin |
+| [`dify-plugin-jikeyan-scholar`](https://github.com/871922384/dify-plugin-jikeyan-scholar) | `v1.0.0` | Dify / Coze 插件 `.difypkg` + OpenAPI 3.1，8 个研究工具，181/181 测试 · Dify and Coze plugin |
+| [`jikeyan-ide-extensions`](https://github.com/871922384/jikeyan-ide-extensions) | `v1.0.0` | VS Code / Open VSX / Trae / WorkBuddy·CodeBuddy / Coder / Cursor / Windsurf / Cline / Roo / Kiro / Zed 扩展与安装器，23/23 测试 · Universal IDE extension pack |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、618,956 页倒班日历站、国家索引与职业指南 · shift templates and the 618,956-page calendar site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：41 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 41 public repositories |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：47 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 47 public repositories |
 
 ## 官方产品 · Official products
 
