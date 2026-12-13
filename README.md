@@ -197,9 +197,9 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-46 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
+50 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
 
-All 46 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
+All 50 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
@@ -211,10 +211,12 @@ All 46 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) | `v1.0.0` | 6 套规范 204 条双语清单 + 49 统计规则 + 120 术语 + 128 SCI 句型 + 8 方案蓝图 · 204 bilingual checklist items plus rules, terms, phrases and blueprints |
 | [`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli) | `v1.0.0` | 零依赖 DOI / PMID / PMCID 互查 + BibTeX/RIS + 合法 OA 检索 · zero-dep DOI/PMID/PMCID lookup, BibTeX/RIS and lawful OA search |
 | [`global-shift-calendars-2027-ics`](https://github.com/871922384/global-shift-calendars-2027-ics) | `v1.0.0` | 273 份 RFC 5545 2027 倒班 `.ics` + 24 职业 + Python CLI · 273 RFC 5545 2027 calendars, 24 careers and a Python CLI |
+| [`shift-work-ics-mcp`](https://github.com/871922384/shift-work-ics-mcp) | `v1.0.0` | 10 个免鉴权倒班 MCP 工具：13 种班制、逐日排班、RFC 5545 `.ics`、2026–2027 九国节假日冲突、夜班睡眠方案、Dinic 年假分配与 SHA-256 值班抽签，147/147 测试 · 10 zero-auth shift MCP tools with ICS export and auditable draws |
 | [`meta-analysis-calculator-cli`](https://github.com/871922384/meta-analysis-calculator-cli) | `v1.0.0` | `meta-calc`：效应量合并、异质性、Egger、森林图与漏斗图 · pooled effects, heterogeneity, Egger and SVG plots |
 | [`diagnostic-test-accuracy-cli`](https://github.com/871922384/diagnostic-test-accuracy-cli) | `v1.0.0` | `dta-calc`：2×2 准确性、DeLong ROC、决策曲线与校准 · accuracy, DeLong ROC, DCA and calibration |
 | [`survival-analysis-km-logrank-cli`](https://github.com/871922384/survival-analysis-km-logrank-cli) | `v1.0.0` | `surv-calc`：KM、log-rank、Cox、C-index 与 RMST · Kaplan-Meier, log-rank, Cox, C-index and RMST |
 | [`propensity-score-matching-cli`](https://github.com/871922384/propensity-score-matching-cli) | `v1.0.0` | `psm-calc`：倾向性评分匹配、IPTW、SMD/方差比平衡与 Love 图 · propensity-score matching, IPTW, balance diagnostics and Love plots |
+| [`clinical-propensity-score-matching-cli`](https://github.com/871922384/clinical-propensity-score-matching-cli) | `v1.0.0` | `clinical-psm`：倾向性评分匹配（含卡钳与替换）、IPTW / ATT / 稳定化 / 重叠权重、SMD 与方差比、Love 图与 PS 镜像图、匹配后效应估计，R 4.6.1 `glm` 对账 ≤ 1e-8，399/399 测试 · Propensity-score matching, weighting and balance with R parity within 1e-8 |
 | [`clinical-table1-baseline-cli`](https://github.com/871922384/clinical-table1-baseline-cli) | `v1.0.0` | `table1-calc`：Table 1 基线表、SMD 与 6 种出版级导出 · Table 1 baselines, SMD and six publication-grade exports |
 | [`clinical-regression-models-cli`](https://github.com/871922384/clinical-regression-models-cli) | `v1.0.0` | `reg-table2`：Table 2 回归（OLS+VIF / Logistic / Modified Poisson）与森林图，277 项 R 对账 · Table 2 regression with forest plot, 277-item R reconciliation |
 | [`clinical-trial-randomization-cli`](https://github.com/871922384/clinical-trial-randomization-cli) | `v1.0.0` | `rct-rand`：简单 / 区组 / 分层 / 最小化随机 + SHA-256 防篡改 · Randomization with SHA-256 audit manifests |
@@ -223,7 +225,7 @@ All 46 public ecosystem repositories are free to use without an account, and eac
 | [`missing-data-rubins-rules-cli`](https://github.com/871922384/missing-data-rubins-rules-cli) | `v1.0.0` | 缺失审计 + Rubin's Rules（Barnard–Rubin df / FMI）+ 临界点二维热图，40/40 测试 · Missing-data audit, Rubin pooling and tipping points |
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | 7 法 FWER/FDR + Storey q-value + Lan-DeMets OF/Pocock/HSD 边界，59/59 测试 · Multiple-testing and group-sequential boundaries |
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`：Aalen-Johansen CIF、Gray (1988) 检验、病因特异性 Cox、Fine-Gray IPCW sHR，R 对账 3e-16–4e-16，25/25 测试 · Competing-risks CIF, Gray test and Fine-Gray sHR |
-| [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) 图论 NMA：伪逆降权、League Table、P-score、节点拆分，R `netmeta 3.9.0` 对账 2.1e-17–8.9e-16，50/50 测试 · Graph-theoretical NMA |
+| [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) 图论 NMA：伪逆降权、League Table、P-score、节点拆分，R `netmeta 3.9.0` 最大绝对差 1.07e-14，413/413 测试 · Graph-theoretical NMA |
 | [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.2.0` | 零依赖 Python + Node SDK/CLI，10 个公开 REST 端点与 10 设计 × 8 语种 MeSH 链接 · Python and Node SDK for the public REST API |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`：10 种设计的中英 Markdown / JSON / LaTeX 方案脚手架，60/60 测试 · Protocol scaffolding for 10 designs |
 | [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`：10 种设计的 PubMed / Europe PMC / OpenAlex 检索式与 PRISMA-S，103/103 测试 · Balanced clinical query builder |
@@ -245,11 +247,12 @@ All 46 public ecosystem repositories are free to use without an account, and eac
 | [`dsh-jikeyan-scholar`](https://github.com/871922384/dsh-jikeyan-scholar) | `v1.0.0` | DeepSeek Harness 原生 Cordis 插件包：12 个免鉴权工具，零运行时依赖，79/79 测试 · DeepSeek Harness plugin with 12 tools |
 | [`jikeyan-plugin-codex`](https://github.com/871922384/jikeyan-plugin-codex) | `v1.0.0` | Codex / Claude Code / OpenClaw / Cursor / Windsurf / VS Code / A2A 多 harness 插件：8 个工作流技能，13/13 测试 · Multi-harness agent plugin |
 | [`dify-plugin-jikeyan-scholar`](https://github.com/871922384/dify-plugin-jikeyan-scholar) | `v1.0.0` | Dify / Coze 插件 `.difypkg` + OpenAPI 3.1，8 个研究工具，181/181 测试 · Dify and Coze plugin |
-| [`jikeyan-ide-extensions`](https://github.com/871922384/jikeyan-ide-extensions) | `v1.0.0` | VS Code / Open VSX / Trae / WorkBuddy·CodeBuddy / Coder / Cursor / Windsurf / Cline / Roo / Kiro / Zed 扩展与安装器，23/23 测试 · Universal IDE extension pack |
+| [`jikeyan-ide-extensions`](https://github.com/871922384/jikeyan-ide-extensions) | `v1.0.0` | VS Code / Open VSX / Trae / WorkBuddy·CodeBuddy / Coder / Cursor / Windsurf / Cline / Roo / Kiro / Zed 扩展与安装器，23/23 测试；Release 另附 `jikeyan-scholar-1.0.0.vsix` · Universal IDE extension pack with a VSIX asset |
+| [`jikeyan-scholar-extension`](https://github.com/871922384/jikeyan-scholar-extension) | `v1.0.0` | Manifest V3 浏览器扩展（Chrome / Edge / Brave / Arc / Firefox）：一键抓取 DOI 元数据、查找合法 OA 全文、复制规范引用，仅 `activeTab` + `storage` 权限，46/46 测试 · MV3 browser companion with minimal permissions |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、618,956 页倒班日历站、国家索引与职业指南 · shift templates and the 618,956-page calendar site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：47 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 47 public repositories |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：50 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 50 public repositories |
 
 ## 官方产品 · Official products
 
