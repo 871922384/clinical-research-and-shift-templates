@@ -51,6 +51,8 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [SCI 投稿与课题里程碑倒推器](https://jikeyan.cn/tools/submission-timeline/) — SCI 投稿与课题里程碑倒推器。
 - [极科研指南库](https://jikeyan.cn/guides/) — 32 篇临床科研与文献指南模板。
 - [生物统计方法选型与报告规范库（`/stats/`）](https://jikeyan.cn/stats/) — 36 篇中文生物统计方法选型与 EQUATOR 报告规范指南。
+- [效应量与 P 值换算器](https://jikeyan.cn/tools/effect-size-converter/) — OR / RR / NNT 与 Hedges' *g* 互换，附 p 值与 z 值核对。
+- [双样本孟德尔随机化工作台](https://jikeyan.cn/tools/mendelian-randomization/) — 浏览器内 IVW、MR-Egger 多效性截距、加权中位数与 Cochran's *Q*，数据不出本地，结果仅用于教学与分析规划。
 
 ### JiYan Research English Global Tools & Guides (`global.jikeyan.cn`)
 
@@ -64,6 +66,8 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [PICO Extraction Matrix](https://global.jikeyan.cn/en/tools/pico-extraction-matrix/) — PICO data-extraction matrix with dual-reviewer reconciliation; data stays local.
 - [RCS Dose–Response Plotter](https://global.jikeyan.cn/en/tools/rcs-dose-response/) — Restricted cubic spline and dose–response curve plotter rendered in the browser.
 - [Randomization Generator](https://global.jikeyan.cn/en/tools/randomization-generator/) — Clinical-trial randomization list and block-allocation generator with a downloadable list.
+- [Effect-Size & P-Value Converter Suite](https://global.jikeyan.cn/en/tools/effect-size-converter/) — Browser-local OR / RR / NNT ↔ Hedges' *g* conversion with p-value and z-score cross-checks.
+- [Two-Sample Mendelian Randomization Workbench](https://global.jikeyan.cn/en/tools/mendelian-randomization/) — Run IVW, MR-Egger intercept pleiotropy, weighted median and Cochran's *Q* on GWAS summary statistics in the browser; tables stay on the device.
 
 ### 极排班 / Tembri 免费工具与中英模板（`jipaiban.junshian.cn`）
 
@@ -207,9 +211,9 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-54 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
+55 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
 
-All 54 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
+All 55 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
@@ -240,6 +244,7 @@ All 54 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-meta-regression-cli`](https://github.com/871922384/clinical-meta-regression-cli) | `v1.0.0` | `clinical-metareg`：研究级元回归（连续 / 分类调节变量）、FE / DerSimonian–Laird / REML、Knapp–Hartung 系数与综合检验、残差 `Q_E` / `I²_res`、`R²` 与 `Q_M`、确定性置换检验、影响诊断与气泡图 SVG、PRISMA 方法段；R 4.6.1 `metafor 5.2.1` 126 项对账最大绝对差 1.26e-10，343/343 测试 · Meta-regression with metafor parity |
 | [`clinical-diagnostic-meta-cli`](https://github.com/871922384/clinical-diagnostic-meta-cli) | `v1.0.0` | `clinical-dta`：诊断试验准确性（DTA）双变量 Meta 分析，Reitsma (2005) 随机效应模型（ML / REML）、双变量预测区、SROC / AUC 与 Deeks 漏斗图不对称检验；R 4.6.1 `metafor::rma.mv(..., struct = "UN")` 至少八位小数吻合，462/462 测试 · Diagnostic test accuracy bivariate meta-analysis |
 | [`clinical-trial-sequential-analysis-cli`](https://github.com/871922384/clinical-trial-sequential-analysis-cli) | `v1.0.0` | `clinical-tsa`：试验序贯分析（TSA），含 `D²` 信息量膨胀的所需信息量（RIS）、Lan–DeMets O'Brien–Fleming / Pocock / Kim–DeMets α 消耗与无效边界、累积 Z 曲线 SVG；base-R 4.6.1 交叉核验边界最大绝对差 ≤ 3e-9，390/390 测试 · Trial Sequential Analysis with alpha-spending boundaries |
+| [`clinical-mendelian-randomization-cli`](https://github.com/871922384/clinical-mendelian-randomization-cli) | `v1.0.0` | `clinical-mr`：双样本孟德尔随机化（等位基因协调与链翻转、IVW 固定/随机效应、MR-Egger 多效性截距与 `I²_GX`、加权/简单中位数、加权众数、Cochran's Q、留一法、单 SNP 与 MR-Steiger 方向性、scatter / forest / funnel SVG），独立 R 4.6.1 实现对账最大绝对差 7.1e-15，358/358 测试 · Two-sample Mendelian randomization toolkit |
 | [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.4.0` | 零依赖 Python + Node SDK/CLI，10 个公开 REST 端点、10 设计 × 8 语种 MeSH 链接与托管稿件审阅工具，132 Python + 78 Node 测试 · Python and Node SDK for the public REST API |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`：10 种设计的中英 Markdown / JSON / LaTeX 方案脚手架，60/60 测试 · Protocol scaffolding for 10 designs |
 | [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`：10 种设计的 PubMed / Europe PMC / OpenAlex 检索式与 PRISMA-S，103/103 测试 · Balanced clinical query builder |
@@ -266,7 +271,7 @@ All 54 public ecosystem repositories are free to use without an account, and eac
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、618,956 页倒班日历站、国家索引与职业指南 · shift templates and the 618,956-page calendar site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：54 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 54 public repositories |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：55 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 55 public repositories |
 
 ## 官方产品 · Official products
 
