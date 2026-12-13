@@ -55,6 +55,8 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [双样本孟德尔随机化工作台](https://jikeyan.cn/tools/mendelian-randomization/) — 浏览器内 IVW、MR-Egger 多效性截距、加权中位数与 Cochran's *Q*，数据不出本地，结果仅用于教学与分析规划。
 - [贝叶斯层次 Meta 分析工作台](https://jikeyan.cn/tools/bayesian-meta-analysis/) — 浏览器内精确数值积分的贝叶斯随机效应 Meta（Turner / 半正态 / 半柯西先验、精确后验区间、Savage–Dickey 贝叶斯因子与收缩），数据不出本地。
 - [因果中介与敏感性分析工作台](https://jikeyan.cn/tools/mediation-analysis/) — 浏览器内 ACME / ADE 中介分解、Sobel / Aroian / Goodman 检验与 Imai–Keele–Yamamoto 敏感性分析，数据不出本地。
+- [纵向混合效应模型工作台](https://jikeyan.cn/tools/mixed-effects-lmm/) — 浏览器内 REML / ML 随机截距或斜率线性混合模型、方差分量、ICC、边际与条件 R²、组 × 时间交互，导出矢量 SVG 与 600 DPI PNG，数据不出本地。
+- [网状 Meta 联赛表与 SUCRA 工作台](https://jikeyan.cn/tools/nma-league-table/) — 浏览器内频率学派网状 Meta（Moore–Penrose Laplacian、REML / DerSimonian–Laird 异质性、联赛表、P 分数与 SUCRA、Q 分解与连通性检查），导出 SVG / PNG / CSV / JSON，数据不出本地。
 
 ### JiYan Research English Global Tools & Guides (`global.jikeyan.cn`)
 
@@ -72,6 +74,8 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [Two-Sample Mendelian Randomization Workbench](https://global.jikeyan.cn/en/tools/mendelian-randomization/) — Run IVW, MR-Egger intercept pleiotropy, weighted median and Cochran's *Q* on GWAS summary statistics in the browser; tables stay on the device.
 - [Bayesian Hierarchical Meta-Analysis Workbench](https://global.jikeyan.cn/en/tools/bayesian-meta-analysis/) — Browser-local Bayesian random-effects meta-analysis with Turner / Half-Normal / Half-Cauchy priors, exact posterior intervals, a Savage–Dickey Bayes factor and shrinkage; tables stay on the device.
 - [Causal Mediation & Sensitivity Analysis Workbench](https://global.jikeyan.cn/en/tools/mediation-analysis/) — Browser-local ACME / ADE mediation decomposition with Sobel / Aroian / Goodman tests and Imai–Keele–Yamamoto sensitivity analysis; tables stay on the device.
+- [Longitudinal Mixed-Effects (LMM) Workbench](https://global.jikeyan.cn/en/tools/mixed-effects-lmm/) — Browser-local REML / ML random-intercept or random-slope linear mixed models with variance components, ICC, marginal and conditional R², group × time interaction and journal-ready trajectories; exports vector SVG and 600 DPI PNG.
+- [Network Meta-Analysis League Table & SUCRA Workbench](https://global.jikeyan.cn/en/tools/nma-league-table/) — Browser-local frequentist network meta-analysis with Moore–Penrose Laplacian estimation, REML / DerSimonian–Laird heterogeneity, a complete league table, P-scores and SUCRA, `Q` total / within / between decomposition and a connectivity check; exports SVG, PNG, CSV and JSON.
 
 ### 极排班 / Tembri 免费工具与中英模板（`jipaiban.junshian.cn`）
 
@@ -83,6 +87,8 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [倒班生物钟光照锚点规划器](https://jipaiban.junshian.cn/tools/circadian-shift-planner/) — 2026–2027 围绕自身班制的作息与光照锚点规划，仅作睡眠与光照提示，非医疗建议。
 - [请假衔接优化器](https://jipaiban.junshian.cn/tools/pto-bridge-optimizer/) — 用最少请假天数跨周末与节假日衔接最长连休，仅作规划、不算薪。
 - [团队公平抽签器](https://jipaiban.junshian.cn/tools/team-fair-draw/) — 节假日值班、调休顺序与奖品档位的可复核团队抽签，记录抽签结果，不做科室自动排班、不算薪。
+- [倒班疲劳评分器](https://jipaiban.junshian.cn/tools/shift-fatigue-score/) — 对 28 / 56 天与 2026–2027 排班做疲劳负荷与恢复风险评分（连续班次与夜班、`<11h` 快速返岗、`12h+` 长班、周超 48 小时、夜班恢复），导出 CSV / `.ics` 标记与 SVG 曲线，仅作规划、不构成医学评估。
+- [值班轮转公平分配器](https://jipaiban.junshian.cn/tools/oncall-rotation-fairness/) — 输入日期区间、2–20 人与上季结转，跨 7 国节假日平衡总量 / 周末 / 节假日值班、避免连续值班，附 Gini 与最大最小公平图，导出 Slack / 企业微信、CSV 与逐人 `.ics`，不算薪、不做科室自动排班。
 - [中文倒班模板库](https://jipaiban.junshian.cn/templates/) — 16 套中文倒班模板。
 - [中文岗位排班专题库（`/rosters/`）](https://jipaiban.junshian.cn/rosters/) — 覆盖临床医护、公安消防、制造运维、交通服务等多岗位倒班场景专题。
 - [English Shift Rotation Templates](https://jipaiban.junshian.cn/en/templates/) — 15 English Shift Rotation Templates (Panama 2-2-3, DuPont, Pitman, 12h ICU, etc.).
@@ -96,6 +102,8 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [Circadian Shift Planner](https://jipaiban.junshian.cn/en/tools/circadian-shift-planner/) — Circadian light-anchor routine planner for 2026–2027 built around your own rotation; sleep and light cues only, not medical advice.
 - [PTO Bridge Optimizer](https://jipaiban.junshian.cn/en/tools/pto-bridge-optimizer/) — Turns the fewest leave days into the longest continuous break by bridging leave across weekends and holidays; planning only, no payroll.
 - [Team Fair Draw](https://jipaiban.junshian.cn/en/tools/team-fair-draw/) — Auditable team draw for holiday duty, PTO order and prize tiers with weighted fair tickets; records a draw, does not roster a department or compute wages.
+- [Shift Fatigue Score Checker](https://jipaiban.junshian.cn/en/tools/shift-fatigue-score/) — Scores a 28-day / 56-day / 2026–2027 roster for fatigue load and recovery risk — consecutive shifts and nights, `<11h` quick returns, `12h+` blocks, weeks above 48 hours and short night-block recovery — with CSV / `.ics` flags and an SVG curve; planning aid only, not a medical assessment.
+- [On-Call & Weekend Call Fairness Allocator](https://jipaiban.junshian.cn/en/tools/oncall-rotation-fairness/) — Turns a date window, 2–20 people and carry-over into a balanced on-call draft across US / UK / CA / AU / DE / JP / CN calendars, avoids back-to-back calls, shows a Gini and max-min fairness chart and exports Slack / WeCom, CSV and per-person `.ics`; no payroll and no departmental auto-rostering.
 
 All live tools carry a floating Feedback entry wired to a live SMTP notification pipeline. / 所有线上工具均带浮动反馈入口，接入实时 SMTP 通知管道。
 
@@ -131,7 +139,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 动态 `.ics` 引擎入口 · Dynamic `.ics` engine | 609,758 条排班 URL · shift URLs | [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/) |
 | 官方 PyPI 包 · Official PyPI packages | 4 个 · `pip install` | `medical-sample-size-calculator` · `pubmed-doi-open-access-cli` · `clinical-figures` · `meta-analysis-calculator-cli` |
 | 在线科研工作台 · Global Research Workbench | 本地优先 · local-first | [global.jikeyan.cn/en/workbench/](https://global.jikeyan.cn/en/workbench/) · 学术 / LLM 双 BYOK |
-| 免费浏览器工具 · Free browser tools | 免登录 · no login | [文献筛选](https://global.jikeyan.cn/en/tools/screening-workbench/) · [CONSORT / STROBE 流程图](https://global.jikeyan.cn/en/tools/consort-flow-builder/) · [Table 1](https://global.jikeyan.cn/en/tools/table1-generator/) · [RoB 2 红绿灯](https://global.jikeyan.cn/en/tools/rob2-traffic-light/) · [剂量反应 / IC50](https://global.jikeyan.cn/en/tools/dose-response-ic50/) · [Bland–Altman](https://global.jikeyan.cn/en/tools/bland-altman-agreement/) · [亚组森林图](https://global.jikeyan.cn/en/tools/subgroup-forest-plot/) · [竞争风险 CIF](https://global.jikeyan.cn/en/tools/competing-risks-cif/) · [核对单工作台](https://global.jikeyan.cn/en/tools/reporting-checklist-studio/) · [GRADE SoF](https://global.jikeyan.cn/en/tools/grade-sof-builder/) · [E-value / 脆弱度](https://global.jikeyan.cn/en/tools/evalue-fragility/) · [BibTeX 清洗](https://global.jikeyan.cn/en/tools/bibtex-cleaner/) · [阅读队列](https://global.jikeyan.cn/en/tools/reading-queue/) · [审稿回复矩阵](https://global.jikeyan.cn/en/tools/rebuttal-matrix/) · [班次重叠查找](https://jipaiban.junshian.cn/en/tools/shift-overlap-finder/) · [班组排班海报](https://jipaiban.junshian.cn/en/tools/crew-roster-poster/) · [贝叶斯 Meta](https://global.jikeyan.cn/en/tools/bayesian-meta-analysis/) · [因果中介](https://global.jikeyan.cn/en/tools/mediation-analysis/) · [错峰休息](https://jipaiban.junshian.cn/en/tools/shift-break-planner/) · [生物钟光照](https://jipaiban.junshian.cn/en/tools/circadian-shift-planner/) · [请假衔接](https://jipaiban.junshian.cn/en/tools/pto-bridge-optimizer/) · [团队公平抽签](https://jipaiban.junshian.cn/en/tools/team-fair-draw/) |
+| 免费浏览器工具 · Free browser tools | 免登录 · no login | [文献筛选](https://global.jikeyan.cn/en/tools/screening-workbench/) · [CONSORT / STROBE 流程图](https://global.jikeyan.cn/en/tools/consort-flow-builder/) · [Table 1](https://global.jikeyan.cn/en/tools/table1-generator/) · [RoB 2 红绿灯](https://global.jikeyan.cn/en/tools/rob2-traffic-light/) · [剂量反应 / IC50](https://global.jikeyan.cn/en/tools/dose-response-ic50/) · [Bland–Altman](https://global.jikeyan.cn/en/tools/bland-altman-agreement/) · [亚组森林图](https://global.jikeyan.cn/en/tools/subgroup-forest-plot/) · [竞争风险 CIF](https://global.jikeyan.cn/en/tools/competing-risks-cif/) · [核对单工作台](https://global.jikeyan.cn/en/tools/reporting-checklist-studio/) · [GRADE SoF](https://global.jikeyan.cn/en/tools/grade-sof-builder/) · [E-value / 脆弱度](https://global.jikeyan.cn/en/tools/evalue-fragility/) · [BibTeX 清洗](https://global.jikeyan.cn/en/tools/bibtex-cleaner/) · [阅读队列](https://global.jikeyan.cn/en/tools/reading-queue/) · [审稿回复矩阵](https://global.jikeyan.cn/en/tools/rebuttal-matrix/) · [班次重叠查找](https://jipaiban.junshian.cn/en/tools/shift-overlap-finder/) · [班组排班海报](https://jipaiban.junshian.cn/en/tools/crew-roster-poster/) · [贝叶斯 Meta](https://global.jikeyan.cn/en/tools/bayesian-meta-analysis/) · [因果中介](https://global.jikeyan.cn/en/tools/mediation-analysis/) · [错峰休息](https://jipaiban.junshian.cn/en/tools/shift-break-planner/) · [生物钟光照](https://jipaiban.junshian.cn/en/tools/circadian-shift-planner/) · [请假衔接](https://jipaiban.junshian.cn/en/tools/pto-bridge-optimizer/) · [团队公平抽签](https://jipaiban.junshian.cn/en/tools/team-fair-draw/) · [纵向混合效应 LMM](https://global.jikeyan.cn/en/tools/mixed-effects-lmm/) · [网状 Meta 联赛表](https://global.jikeyan.cn/en/tools/nma-league-table/) · [倒班疲劳评分](https://jipaiban.junshian.cn/en/tools/shift-fatigue-score/) · [值班公平分配](https://jipaiban.junshian.cn/en/tools/oncall-rotation-fairness/) |
 | 休假与值班公平抽签 · Fair leave and duty draw | 公开可复核 · auditable | [年假抽签](https://jipaiban.junshian.cn/tools/annual-leave-lottery/) · [通用抽签](https://jipaiban.junshian.cn/tools/lucky-draw/) · [公平值班抽签](https://jipaiban.junshian.cn/tools/fair-duty-draw/)（不算薪、不做科室自动排班 · no payroll, no auto-rostering） |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
@@ -223,9 +231,9 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-56 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
+57 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
 
-All 56 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
+All 57 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
@@ -258,6 +266,7 @@ All 56 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-trial-sequential-analysis-cli`](https://github.com/871922384/clinical-trial-sequential-analysis-cli) | `v1.0.0` | `clinical-tsa`：试验序贯分析（TSA），含 `D²` 信息量膨胀的所需信息量（RIS）、Lan–DeMets O'Brien–Fleming / Pocock / Kim–DeMets α 消耗与无效边界、累积 Z 曲线 SVG；base-R 4.6.1 交叉核验边界最大绝对差 ≤ 3e-9，390/390 测试 · Trial Sequential Analysis with alpha-spending boundaries |
 | [`clinical-mendelian-randomization-cli`](https://github.com/871922384/clinical-mendelian-randomization-cli) | `v1.0.0` | `clinical-mr`：双样本孟德尔随机化（等位基因协调与链翻转、IVW 固定/随机效应、MR-Egger 多效性截距与 `I²_GX`、加权/简单中位数、加权众数、Cochran's Q、留一法、单 SNP 与 MR-Steiger 方向性、scatter / forest / funnel SVG），独立 R 4.6.1 实现对账最大绝对差 7.1e-15，358/358 测试 · Two-sample Mendelian randomization toolkit |
 | [`clinical-bayesian-meta-cli`](https://github.com/871922384/clinical-bayesian-meta-cli) | `v1.0.0` | `clinical-bayes-meta`：贝叶斯层次随机效应 Meta 分析（精确二维 Gauss–Legendre 积分、Turner / 半正态 / 半柯西先验、精确后验混合区间、Savage–Dickey `BF10` 异质性检验、研究级收缩），独立 R 4.6.1 对账 329 项至约 1e-12，822 项 pytest 检查 · Bayesian hierarchical meta-analysis toolkit |
+| [`clinical-causal-mediation-cli`](https://github.com/871922384/clinical-causal-mediation-cli) | `v1.0.0` | `clinical-mediation`：因果中介分析与 Imai 敏感性分析（自然间接 ACME 与直接 ADE 效应、Sobel / delta / Monte-Carlo / bootstrap 推断、残差相关敏感性曲线与精确零点 `rho*`），17 项 base-R 4.6.1 对账至 1.1e-14，489 项 pytest 检查 · Causal mediation and Imai sensitivity analysis |
 | [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.4.0` | 零依赖 Python + Node SDK/CLI，10 个公开 REST 端点、10 设计 × 8 语种 MeSH 链接与托管稿件审阅工具，132 Python + 78 Node 测试 · Python and Node SDK for the public REST API |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`：10 种设计的中英 Markdown / JSON / LaTeX 方案脚手架，60/60 测试 · Protocol scaffolding for 10 designs |
 | [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`：10 种设计的 PubMed / Europe PMC / OpenAlex 检索式与 PRISMA-S，103/103 测试 · Balanced clinical query builder |
@@ -284,7 +293,7 @@ All 56 public ecosystem repositories are free to use without an account, and eac
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、618,956 页倒班日历站、国家索引与职业指南 · shift templates and the 618,956-page calendar site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：56 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 56 public repositories |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：57 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 57 public repositories |
 
 ## 官方产品 · Official products
 
