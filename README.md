@@ -105,7 +105,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 动态 `.ics` 引擎入口 · Dynamic `.ics` engine | 609,758 条排班 URL · shift URLs | [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/) |
 | 官方 PyPI 包 · Official PyPI packages | 4 个 · `pip install` | `medical-sample-size-calculator` · `pubmed-doi-open-access-cli` · `clinical-figures` · `meta-analysis-calculator-cli` |
 | 在线科研工作台 · Global Research Workbench | 本地优先 · local-first | [global.jikeyan.cn/en/workbench/](https://global.jikeyan.cn/en/workbench/) · 学术 / LLM 双 BYOK |
-| 免费浏览器工具 · Free browser tools | 免登录 · no login | [文献筛选](https://global.jikeyan.cn/en/tools/screening-workbench/) · [CONSORT / STROBE 流程图](https://global.jikeyan.cn/en/tools/consort-flow-builder/) · [Table 1](https://global.jikeyan.cn/en/tools/table1-generator/) · [RoB 2 红绿灯](https://global.jikeyan.cn/en/tools/rob2-traffic-light/) · [剂量反应 / IC50](https://global.jikeyan.cn/en/tools/dose-response-ic50/) · [Bland–Altman](https://global.jikeyan.cn/en/tools/bland-altman-agreement/) |
+| 免费浏览器工具 · Free browser tools | 免登录 · no login | [文献筛选](https://global.jikeyan.cn/en/tools/screening-workbench/) · [CONSORT / STROBE 流程图](https://global.jikeyan.cn/en/tools/consort-flow-builder/) · [Table 1](https://global.jikeyan.cn/en/tools/table1-generator/) · [RoB 2 红绿灯](https://global.jikeyan.cn/en/tools/rob2-traffic-light/) · [剂量反应 / IC50](https://global.jikeyan.cn/en/tools/dose-response-ic50/) · [Bland–Altman](https://global.jikeyan.cn/en/tools/bland-altman-agreement/) · [亚组森林图](https://global.jikeyan.cn/en/tools/subgroup-forest-plot/) · [竞争风险 CIF](https://global.jikeyan.cn/en/tools/competing-risks-cif/) · [核对单工作台](https://global.jikeyan.cn/en/tools/reporting-checklist-studio/) · [班次重叠查找](https://jipaiban.junshian.cn/en/tools/shift-overlap-finder/) |
 | 休假与值班公平抽签 · Fair leave and duty draw | 公开可复核 · auditable | [年假抽签](https://jipaiban.junshian.cn/tools/annual-leave-lottery/) · [通用抽签](https://jipaiban.junshian.cn/tools/lucky-draw/) · [公平值班抽签](https://jipaiban.junshian.cn/tools/fair-duty-draw/)（不算薪、不做科室自动排班 · no payroll, no auto-rostering） |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
@@ -127,7 +127,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
 | 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
-**开源 MCP Server v2.1.0（MIT，免鉴权，37 个工具 + 8 份数据集，220/220 测试；可选 Academic BYOK）· Open-source MCP server v2.1.0 (MIT, no auth, 37 tools + 8 datasets, 220/220 tests; optional Academic BYOK)**
+**开源 MCP Server v2.3.0（MIT，免鉴权，44 个工具 + 8 份数据集，249/249 测试；可选 Academic BYOK）· Open-source MCP server v2.3.0 (MIT, no auth, 44 tools + 8 datasets, 249/249 tests; optional Academic BYOK)**
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -197,13 +197,13 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-50 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
+51 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
 
-All 50 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
+All 51 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v2.1.0` | 37 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，含多源文献检索、OA 全文切片与引文核验，可选 Academic BYOK，220/220 测试 · 37 no-auth MCP tools + 8 CC-BY-4.0 datasets, 220/220 tests |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v2.3.0` | 44 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，含多源文献检索、OA 全文切片与引文核验，可选 Academic BYOK，249/249 测试 · 44 no-auth MCP tools + 8 CC-BY-4.0 datasets, 249/249 tests |
 | [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.7.0` | 26 个跨平台 Agent 技能，33/33 + 1 live 测试、75 个端点 HTTP 200 · 26 cross-platform agent skills, 33/33 + 1 live tests |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 本 DOAJ + OpenAlex 生物医学 OA 期刊，41 学科 · 7,500 OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 类出版级图表：零依赖 Python SVG CLI + 12 份 R + 12 份 Python 模板 · 12 figure types with three implementations |
@@ -224,9 +224,10 @@ All 50 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-evidence-grading-grade-cli`](https://github.com/871922384/clinical-evidence-grading-grade-cli) | `v1.0.0` | `grade-sof`：GRADE 确定性 + SoF 表（绝对风险 / Altman NNT / OIS / 5 降级 + 3 升级），34/34 测试，R 4.6.1 Δ=0.0 · GRADE certainty and Summary of Findings |
 | [`missing-data-rubins-rules-cli`](https://github.com/871922384/missing-data-rubins-rules-cli) | `v1.0.0` | 缺失审计 + Rubin's Rules（Barnard–Rubin df / FMI）+ 临界点二维热图，40/40 测试 · Missing-data audit, Rubin pooling and tipping points |
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | 7 法 FWER/FDR + Storey q-value + Lan-DeMets OF/Pocock/HSD 边界，59/59 测试 · Multiple-testing and group-sequential boundaries |
-| [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`：Aalen-Johansen CIF、Gray (1988) 检验、病因特异性 Cox、Fine-Gray IPCW sHR，R 对账 3e-16–4e-16，25/25 测试 · Competing-risks CIF, Gray test and Fine-Gray sHR |
+| [`clinical-missing-data-imputation-cli`](https://github.com/871922384/clinical-missing-data-imputation-cli) | `v1.0.0` | `clinical-mice`：MICE / PMM 多重插补（链式方程、供体选择、缺失诊断）+ Rubin's Rules（Barnard–Rubin df），77 项 R 4.6.1 `mice` 对账，最大相对差 1.20e-14，447/447 测试 · MICE / PMM multiple imputation, diagnostics and Rubin's Rules pooling |
+| [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`：Aalen-Johansen CIF（Aalen 影响函数 SE 与 log-log CI）、Gray (1988) 检验、病因特异性 Cox、Fine-Gray IPCW sHR 与 number-at-risk SVG，R 4.6.1 对账，488/488 测试 · Competing-risks CIF, Gray test and Fine-Gray sHR |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) 图论 NMA：伪逆降权、League Table、P-score、节点拆分，R `netmeta 3.9.0` 最大绝对差 1.07e-14，413/413 测试 · Graph-theoretical NMA |
-| [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.2.0` | 零依赖 Python + Node SDK/CLI，10 个公开 REST 端点与 10 设计 × 8 语种 MeSH 链接 · Python and Node SDK for the public REST API |
+| [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.4.0` | 零依赖 Python + Node SDK/CLI，10 个公开 REST 端点、10 设计 × 8 语种 MeSH 链接与托管稿件审阅工具，132 Python + 78 Node 测试 · Python and Node SDK for the public REST API |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`：10 种设计的中英 Markdown / JSON / LaTeX 方案脚手架，60/60 测试 · Protocol scaffolding for 10 designs |
 | [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`：10 种设计的 PubMed / Europe PMC / OpenAlex 检索式与 PRISMA-S，103/103 测试 · Balanced clinical query builder |
 | [`medical-systematic-review-prisma-cli`](https://github.com/871922384/medical-systematic-review-prisma-cli) | `v1.0.0` | `prisma-review`：PRISMA 2020 SVG 流程图、三级去重、RoB 2 图与 27 项核对单，141/141 测试 · PRISMA 2020 toolkit |
@@ -252,7 +253,7 @@ All 50 public ecosystem repositories are free to use without an account, and eac
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、618,956 页倒班日历站、国家索引与职业指南 · shift templates and the 618,956-page calendar site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：50 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 50 public repositories |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：51 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 51 public repositories |
 
 ## 官方产品 · Official products
 
