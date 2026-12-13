@@ -60,6 +60,10 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [Open Access Paper Finder](https://global.jikeyan.cn/en/tools/open-access-paper-finder/) — Legal Open Access Paper Finder.
 - [English Clinical Research & Literature Guides](https://global.jikeyan.cn/en/guides/) — 16 English Clinical Research & Literature Guides.
 - [Biostatistics Method Selection & Reporting Guides (`/en/stats/`)](https://global.jikeyan.cn/en/stats/) — 36 English biostatistics method selection and EQUATOR reporting guides (CONSORT, STROBE, PRISMA 2020, TRIPOD, STARD, CARE, SPIRIT, GRADE).
+- [Kaplan–Meier Curve Digitizer](https://global.jikeyan.cn/en/tools/km-curve-digitizer/) — Digitise a published KM curve and reconstruct Guyot individual patient data in the browser.
+- [PICO Extraction Matrix](https://global.jikeyan.cn/en/tools/pico-extraction-matrix/) — PICO data-extraction matrix with dual-reviewer reconciliation; data stays local.
+- [RCS Dose–Response Plotter](https://global.jikeyan.cn/en/tools/rcs-dose-response/) — Restricted cubic spline and dose–response curve plotter rendered in the browser.
+- [Randomization Generator](https://global.jikeyan.cn/en/tools/randomization-generator/) — Clinical-trial randomization list and block-allocation generator with a downloadable list.
 
 ### 极排班 / Tembri 免费工具与中英模板（`jipaiban.junshian.cn`）
 
@@ -72,6 +76,12 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 - [English Shift Rotation Templates](https://jipaiban.junshian.cn/en/templates/) — 15 English Shift Rotation Templates (Panama 2-2-3, DuPont, Pitman, 12h ICU, etc.).
 - [English Job-Specific Shift Roster Guides (`/en/rosters/`)](https://jipaiban.junshian.cn/en/rosters/) — Shift roster guides tailored by clinical and frontline roles (NICU, PICU, ICU, ER, firefighter, EMS, factory, etc.).
 - [English Shift Planning Guides (`/en/guides/`)](https://jipaiban.junshian.cn/en/guides/) — Practical English guides on 3×12, Panama vs. DuPont, Pitman, night-shift recovery, and local-first shift calendars.
+- [Shift Swap Fairness](https://jipaiban.junshian.cn/en/tools/shift-swap-fairness/) — Swap fairness balance and `<11h` minimum rest-window check; audits a swap, does not roster a department or compute wages.
+- [Night-Shift Quota Tracker](https://jipaiban.junshian.cn/en/tools/night-shift-quota/) — Annual night-shift and weekend count tracker against a team quota; no wage or allowance calculation.
+- [Handover Board](https://jipaiban.junshian.cn/en/tools/handover-board/) — Multi-timezone crew and on-call handover board for passing context across shifts; no payroll and no auto-rostering.
+- [Shift Pattern Library](https://jipaiban.junshian.cn/en/tools/shift-pattern-library/) — Global shift-pattern library with `.ics` deep links for each pattern; reference and export only.
+
+All live tools carry a floating Feedback entry wired to a live SMTP notification pipeline. / 所有线上工具均带浮动反馈入口，接入实时 SMTP 通知管道。
 
 ## 2026 年 12 月最新汇总 · Latest free tools, journals, guides and 2027 calendars
 
@@ -197,9 +207,9 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-52 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
+54 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
 
-All 52 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
+All 54 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
@@ -228,6 +238,8 @@ All 52 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`：Aalen-Johansen CIF（Aalen 影响函数 SE 与 log-log CI）、Gray (1988) 检验、病因特异性 Cox、Fine-Gray IPCW sHR 与 number-at-risk SVG，R 4.6.1 对账，488/488 测试 · Competing-risks CIF, Gray test and Fine-Gray sHR |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) 图论 NMA：伪逆降权、League Table、P-score、节点拆分，R `netmeta 3.9.0` 最大绝对差 1.07e-14，413/413 测试 · Graph-theoretical NMA |
 | [`clinical-meta-regression-cli`](https://github.com/871922384/clinical-meta-regression-cli) | `v1.0.0` | `clinical-metareg`：研究级元回归（连续 / 分类调节变量）、FE / DerSimonian–Laird / REML、Knapp–Hartung 系数与综合检验、残差 `Q_E` / `I²_res`、`R²` 与 `Q_M`、确定性置换检验、影响诊断与气泡图 SVG、PRISMA 方法段；R 4.6.1 `metafor 5.2.1` 126 项对账最大绝对差 1.26e-10，343/343 测试 · Meta-regression with metafor parity |
+| [`clinical-diagnostic-meta-cli`](https://github.com/871922384/clinical-diagnostic-meta-cli) | `v1.0.0` | `clinical-dta`：诊断试验准确性（DTA）双变量 Meta 分析，Reitsma (2005) 随机效应模型（ML / REML）、双变量预测区、SROC / AUC 与 Deeks 漏斗图不对称检验；R 4.6.1 `metafor::rma.mv(..., struct = "UN")` 至少八位小数吻合，462/462 测试 · Diagnostic test accuracy bivariate meta-analysis |
+| [`clinical-trial-sequential-analysis-cli`](https://github.com/871922384/clinical-trial-sequential-analysis-cli) | `v1.0.0` | `clinical-tsa`：试验序贯分析（TSA），含 `D²` 信息量膨胀的所需信息量（RIS）、Lan–DeMets O'Brien–Fleming / Pocock / Kim–DeMets α 消耗与无效边界、累积 Z 曲线 SVG；base-R 4.6.1 交叉核验边界最大绝对差 ≤ 3e-9，390/390 测试 · Trial Sequential Analysis with alpha-spending boundaries |
 | [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.4.0` | 零依赖 Python + Node SDK/CLI，10 个公开 REST 端点、10 设计 × 8 语种 MeSH 链接与托管稿件审阅工具，132 Python + 78 Node 测试 · Python and Node SDK for the public REST API |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`：10 种设计的中英 Markdown / JSON / LaTeX 方案脚手架，60/60 测试 · Protocol scaffolding for 10 designs |
 | [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`：10 种设计的 PubMed / Europe PMC / OpenAlex 检索式与 PRISMA-S，103/103 测试 · Balanced clinical query builder |
@@ -254,7 +266,7 @@ All 52 public ecosystem repositories are free to use without an account, and eac
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、618,956 页倒班日历站、国家索引与职业指南 · shift templates and the 618,956-page calendar site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
-| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：52 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 52 public repositories |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：54 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 54 public repositories |
 
 ## 官方产品 · Official products
 
