@@ -75,9 +75,9 @@ See the [shift tools](https://jipaiban.junshian.cn/tools/), the [shift template 
 
 ## 2026 年 12 月最新汇总 · Latest free tools, journals, guides and 2027 calendars
 
-模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-12，四个站点合计 **3,357,424 条线上可索引 URL**（唯一规范 URL 1,736,867，较冷启动 776 URL 扩容 4,326 倍），覆盖 8 种语言；其中倒班站 **116,300 页**（107,102 条 Go SSR 排班 URL + 9,198 条静态页）。
+模板解决"结构"，下面这份清单解决"数据与参考页"。以下全部免费、免登录，并在每个入口标注来源与适用范围；两份配套 Awesome 仓库保留了完整目录与选取标准。截至 2026-12-13，四个站点合计 **24,697,728 条线上可索引 URL**（唯一规范 URL 12,658,347，较冷启动 776 URL 扩容 31,827 倍），覆盖 8 种语言；其中倒班站 **618,956 页**（609,758 条 Go SSR 排班 URL + 9,198 条静态页），覆盖 40 国、21 套班制与 2026–2029。
 
-Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-12 the four sites publish **3,357,424 live indexable URLs** across 8 languages (1,736,867 unique canonical URLs, 4,326× the 776-URL cold start); the shift site alone is **116,300 pages** (107,102 SSR shift URLs + 9,198 static pages).
+Templates give you the structure; the list below gives you the reference data behind it. Everything here is free and requires no account, and each entry states its source and its scope boundary. The two companion Awesome repositories keep the full annotated directory. As of 2026-12-13 the four sites publish **24,697,728 live indexable URLs** across 4 domains and 8 languages (12,658,347 unique canonical URLs, 31,827× the 776-URL cold start); the shift site alone is **618,956 pages** (609,758 SSR shift URLs + 9,198 static pages) across 40 countries, 21 shift cycles and 2026–2029.
 
 ### 免费工具与参考库 · Free tools and reference libraries
 
@@ -98,11 +98,11 @@ Templates give you the structure; the list below gives you the reference data be
 | 班制两两对比矩阵 · Pairwise shift-pattern comparisons | 1,688 页 · 210 pairs × 8 languages + 8 index pages | [jipaiban.junshian.cn/compare/](https://jipaiban.junshian.cn/compare/) · [/en/compare/](https://jipaiban.junshian.cn/en/compare/) |
 | 2027 单节假日值班矩阵 · 2027 single-holiday duty matrix | 1,128 页 · 141 holidays × 8 languages | [jipaiban.junshian.cn/calendars-2027/country/china/](https://jipaiban.junshian.cn/calendars-2027/country/china/) · [shift hub](https://jipaiban.junshian.cn/en/shift-hub/) |
 | 职业 × 班制适配页 · Career × pattern fit pages | 1,536 页 · 24 careers × 8 patterns × 8 languages | [jipaiban.junshian.cn/careers/icu-nurse/two-shift-12h-2on2off/](https://jipaiban.junshian.cn/careers/icu-nurse/two-shift-12h-2on2off/) · [/en/careers/](https://jipaiban.junshian.cn/en/careers/) |
-| 倒班站总页数 · Total jipaiban pages | **116,300**（107,102 条 Go SSR 排班 URL + 2,016 年度矩阵 + 2,016 逐月页 + 1,680 班制对比页 + 1,128 单节假日值班矩阵页 + 1,536 职业 × 班制适配页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页） · 116,300 pages | Wave-23/24 后实测 · measured after Wave-23/24 |
+| 倒班站总页数 · Total jipaiban pages | **618,956**（609,758 条 Go SSR 排班 URL + 2,016 年度矩阵 + 2,016 逐月页 + 1,680 班制对比页 + 1,128 单节假日值班矩阵页 + 1,536 职业 × 班制适配页 + 96 国家索引 + 192 职业指南 + 8 职业索引 + 56 职业分类 + 366 保留旧工具页 + 96 月度对比索引 + 8 对比索引页） · 618,956 pages | Wave-23/24 后实测 · measured after Wave-23/24 |
 | NLM MeSH 检索词库 · NLM MeSH vocabulary | **30,956** 条 · terms | [jikeyan.cn/mesh/](https://jikeyan.cn/mesh/) · [English](https://global.jikeyan.cn/en/mesh/) |
 | DOAJ + OpenAlex OA 期刊目录 · OA journal directory | **27,063** 本 · titles | [jikeyan.cn/oa-directory/](https://jikeyan.cn/oa-directory/) · [English](https://global.jikeyan.cn/en/oa-directory/) |
-| 开放获取文献库 · Open-access paper library | **120,000** 篇 × 8 语种 · papers × 8 languages | [jikeyan.cn/oa-papers/](https://jikeyan.cn/oa-papers/) · [English](https://global.jikeyan.cn/en/oa-papers/) |
-| 动态 `.ics` 引擎入口 · Dynamic `.ics` engine | 107,102 条排班 URL · shift URLs | [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/) |
+| 开放获取文献库 · Open-access paper library | **1,000,000** 篇 × 8 语种 · papers × 8 languages | [jikeyan.cn/oa-papers/](https://jikeyan.cn/oa-papers/) · [English](https://global.jikeyan.cn/en/oa-papers/) |
+| 动态 `.ics` 引擎入口 · Dynamic `.ics` engine | 609,758 条排班 URL · shift URLs | [jipaiban.junshian.cn/en/shift-hub/](https://jipaiban.junshian.cn/en/shift-hub/) |
 | 官方 PyPI 包 · Official PyPI packages | 4 个 · `pip install` | `medical-sample-size-calculator` · `pubmed-doi-open-access-cli` · `clinical-figures` · `meta-analysis-calculator-cli` |
 
 - 期刊库只给可核验的开放获取信息（ISSN、出版方、许可路径、学科分类与 DOAJ / OpenAlex 来源记录），**不给影响因子、分区或其他指标数值**。 The journals directory gives verifiable open-access facts — ISSN, publisher, licence route, subject, source record — and **does not publish impact-factor, quartile or other citation-metric values**.
@@ -124,7 +124,7 @@ Templates give you the structure; the list below gives you the reference data be
 | 倒班站 Agent 清单 · Shift agent manifest | [jipaiban.junshian.cn/.well-known/agent.json](https://jipaiban.junshian.cn/.well-known/agent.json) |
 | 倒班模板目录 · Shift template catalog | [jipaiban.junshian.cn/catalog/shift-templates.json](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
-**开源 MCP Server v1.7.0（MIT，免鉴权，25 个工具 + 8 份数据集，151/151 测试）· Open-source MCP server v1.7.0 (MIT, no auth, 25 tools + 8 datasets, 151/151 tests)**
+**开源 MCP Server v1.9.0（MIT，免鉴权，31 个工具 + 8 份数据集，189/189 测试）· Open-source MCP server v1.9.0 (MIT, no auth, 31 tools + 8 datasets, 189/189 tests)**
 
 ```bash
 npx -y github:871922384/jikeyan-research-mcp
@@ -149,13 +149,22 @@ npx -y github:871922384/jikeyan-research-mcp
 | `generate_clinical_table1` | 出版级 Table 1 基线表（SMD、缺失、Markdown/LaTeX） · Publication-ready Table 1 with SMD and export |
 | `evaluate_covariate_balance_psm` | PSM 协变量平衡诊断（SMD、方差比、Kish ESS） · Propensity-score balance diagnostics |
 | `run_clinical_regression` | Table 2 回归（OLS+VIF / Logistic / Zou 2004 Modified Poisson HC0/HC1，森林图） · Table 2 regression with forest plot |
+| `run_meta_analysis` | OR / RR / RD / MD / SMD / HR 合并，固定效应 / MH / DL 随机效应、Q / I² / τ² 与森林图数据 · Effect-size pooling with heterogeneity |
+| `evaluate_diagnostic_accuracy` | 2×2 准确性、Clopper-Pearson / Wilson 区间、DeLong 配对 ROC、DCA 与 Brier 校准 · Accuracy, DeLong ROC, DCA and calibration |
 | `generate_rct_randomization` | 简单 / 变长区组 / 分层 / Pocock–Simon 最小化随机 + SHA-256 审计清单 · Randomization with SHA-256 audit manifests |
+| `calculate_survival_km_logrank` | Kaplan-Meier（Greenwood log-log 区间）、log-rank 家族、Cox C-index 与 RMST / ΔRMST · Survival analysis |
 | `evaluate_agreement_reliability` | κ / Gwet AC1 / 6 型 ICC / Lin's CCC / Bland–Altman / Cronbach α · Agreement and reliability statistics |
 | `grade_evidence_sof` | GRADE 证据确定性 + Summary of Findings（OR/RR/HR → 每千人绝对风险、Altman NNT、OIS、5 降级 + 3 升级） · GRADE certainty and Summary of Findings |
-| `pool_missing_data` | 缺失数据审计 + Rubin's Rules（Barnard–Rubin 自由度、FMI）+ 临界点敏感性热图 · Missing-data audit, Rubin pooling and tipping-point analysis |
-| `adjust_multiple_testing` | 7 种 FWER/FDR 校正 + Storey q-value + Lan-DeMets OF/Pocock/HSD 期中分析边界 · Multiple-testing and group-sequential boundaries |
+| `pool_multiple_imputation_rubin` | 缺失数据审计 + Rubin's Rules（Barnard–Rubin 自由度、FMI）+ 临界点敏感性热图 · Missing-data audit, Rubin pooling and tipping-point analysis |
+| `adjust_multiple_testing_fdr` | 7 种 FWER/FDR 校正 + Storey q-value + Lan-DeMets OF/Pocock/HSD 期中分析边界 · Multiple-testing and group-sequential boundaries |
 | `analyze_competing_risks_cif` | Aalen-Johansen 累积发生率 + Aalen 影响函数 SE + log-log CI + Gray (1988) 检验 + 朴素 1−KM 高估 · Aalen-Johansen CIF, Gray test and naive 1−KM over-estimate |
 | `run_network_meta_analysis` | Rücker (2012) 图论网状 Meta：伪逆降权、多臂试验、League Table、P-score 与节点拆分 · Rücker graph-theoretical NMA with league table, P-scores and node-splitting |
+| `build_pubmed_clinical_query` | 10 种设计的 PubMed / Europe PMC / OpenAlex 平衡检索式，broad/narrow、PICO 组合与 PRISMA-S 记录 · Balanced clinical search builder |
+| `generate_prisma_2020_flow` | PRISMA 2020 流程图（四项守恒恒等式）、SVG 输出与 27 项双语核对单 · PRISMA 2020 flow with conservation checks |
+| `evaluate_model_calibration` | 预测模型校准：校准截距/斜率、Brier、ICI / E50 / E90、Hosmer-Lemeshow、DeLong AUC、DCA 与 NRI / IDI · Prediction-model calibration |
+| `calculate_cluster_rct_icc` | 整群随机试验 ICC、设计效应与群校正的效能 / 样本量 · Cluster-RCT ICC and design effect |
+| `run_interrupted_time_series` | 分段 ITS（Durbin-Watson / Ljung-Box 诊断、Newey-West HAC、AR(1) GLS）与 CITS · Interrupted time series |
+| `run_nonparametric_clinical_test` | Mann-Whitney、符号秩、Kruskal-Wallis、Friedman 与精确分类检验，含 Hodges-Lehmann 区间 · Nonparametric and exact tests |
 
 **8 份 CC-BY-4.0 数据集（可脱离 MCP 单独下载复用）· 8 CC-BY-4.0 datasets (usable without the server)**
 
@@ -179,14 +188,14 @@ npx -y github:871922384/jikeyan-research-mcp
 
 ### 开源生态仓库 · Open-source ecosystem repositories
 
-24 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **3,357,424 条 8 语种可索引 URL**（唯一规范 URL 1,736,867）。
+40 个公开生态仓全部免账号使用，并各自写明适用范围。四个线上站点合计 **24,697,728 条 4 域名 8 语种可索引 URL**（唯一规范 URL 12,658,347）。
 
-All 24 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **3,357,424 indexable URLs across 8 languages** (1,736,867 unique canonical URLs).
+All 40 public ecosystem repositories are free to use without an account, and each states its own scope. The four live sites publish **24,697,728 indexable URLs across 4 domains and 8 languages** (12,658,347 unique canonical URLs).
 
 | 仓库 · Repository | 版本 · Version | 交付物 · What it provides |
 | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.7.0` | 25 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，151/151 测试 · 25 no-auth MCP tools + 8 CC-BY-4.0 datasets, 151/151 tests |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.5.0` | 17 个跨平台 Agent 技能，34/34 测试、66 个端点 HTTP 200 · 17 cross-platform agent skills, 34/34 tests |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.9.0` | 31 个免鉴权 MCP 工具 + 8 份 CC-BY-4.0 数据集，189/189 测试 · 31 no-auth MCP tools + 8 CC-BY-4.0 datasets, 189/189 tests |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.7.0` | 26 个跨平台 Agent 技能，33/33 + 1 live 测试、75 个端点 HTTP 200 · 26 cross-platform agent skills, 33/33 + 1 live tests |
 | [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 本 DOAJ + OpenAlex 生物医学 OA 期刊，41 学科 · 7,500 OA journals across 41 subjects |
 | [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 类出版级图表：零依赖 Python SVG CLI + 12 份 R + 12 份 Python 模板 · 12 figure types with three implementations |
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 个临床样本量与效能公式，零依赖 Python 包 + CLI + R 对照 · 15 formulas, zero-dep Python package + CLI + R reference |
@@ -206,9 +215,26 @@ All 24 public ecosystem repositories are free to use without an account, and eac
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | 7 法 FWER/FDR + Storey q-value + Lan-DeMets OF/Pocock/HSD 边界，59/59 测试 · Multiple-testing and group-sequential boundaries |
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | `cif-calc`：Aalen-Johansen CIF、Gray (1988) 检验、病因特异性 Cox、Fine-Gray IPCW sHR，R 对账 3e-16–4e-16，25/25 测试 · Competing-risks CIF, Gray test and Fine-Gray sHR |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Rücker (2012) 图论 NMA：伪逆降权、League Table、P-score、节点拆分，R `netmeta 3.9.0` 对账 2.1e-17–8.9e-16，50/50 测试 · Graph-theoretical NMA |
+| [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.2.0` | 零依赖 Python + Node SDK/CLI，10 个公开 REST 端点与 10 设计 × 8 语种 MeSH 链接 · Python and Node SDK for the public REST API |
+| [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | `clinical-protocol`：10 种设计的中英 Markdown / JSON / LaTeX 方案脚手架，60/60 测试 · Protocol scaffolding for 10 designs |
+| [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | `pubmed-query`：10 种设计的 PubMed / Europe PMC / OpenAlex 检索式与 PRISMA-S，103/103 测试 · Balanced clinical query builder |
+| [`medical-systematic-review-prisma-cli`](https://github.com/871922384/medical-systematic-review-prisma-cli) | `v1.0.0` | `prisma-review`：PRISMA 2020 SVG 流程图、三级去重、RoB 2 图与 27 项核对单，141/141 测试 · PRISMA 2020 toolkit |
+| [`clinical-biostatistics-r-templates`](https://github.com/871922384/clinical-biostatistics-r-templates) | `v1.0.0` | 16 套 R 生物统计脚本 + 合成数据 + base-R 验证套件，71/71 测试 · 16 R biostatistics scripts |
+| [`clinical-research-latex-templates`](https://github.com/871922384/clinical-research-latex-templates) | `v1.0.0` | 8 套期刊中立 LaTeX 模板，全部 `pdflatex` 编译，43/43 测试 · Eight journal-neutral LaTeX templates |
+| [`clinical-epidemiology-calculators-cli`](https://github.com/871922384/clinical-epidemiology-calculators-cli) | `v1.0.0` | `clinical-epi`：MH OR/RR、CMH、ASR / SMR、发病密度、PAF、McNemar 与 R0，136/136 测试 · Epidemiology engines |
+| [`clinical-pharmacokinetics-nca-cli`](https://github.com/871922384/clinical-pharmacokinetics-nca-cli) | `v1.0.0` | `clinical-pk`：非房室分析、生物等效性 TOST、单房室模型与 SVG 药时曲线，189/189 测试 · Pharmacokinetics NCA |
+| [`clinical-prediction-model-calibration-cli`](https://github.com/871922384/clinical-prediction-model-calibration-cli) | `v1.0.0` | `clinical-predcal`：校准、Brier、ICI / E50 / E90、Hosmer-Lemeshow、DeLong AUC、DCA 与 NRI / IDI，313/313 测试 · Prediction-model calibration |
+| [`clinical-longitudinal-lmm-cli`](https://github.com/871922384/clinical-longitudinal-lmm-cli) | `v1.0.0` | `clinical-lmm`：REML/ML 线性混合模型、ICC、重复测量 ANOVA 与整群试验效能，295/295 测试 · Longitudinal LMM |
+| [`clinical-dose-response-curves-cli`](https://github.com/871922384/clinical-dose-response-curves-cli) | `v1.0.0` | `clinical-dr`：4PL/5PL Hill 曲线、ED50、Michaelis-Menten 与 Bliss/HSA/Loewe 协同，251/251 测试 · Dose-response fitting |
+| [`clinical-parametric-survival-aft-cli`](https://github.com/871922384/clinical-parametric-survival-aft-cli) | `v1.0.0` | `clinical-aft`：Weibull / exponential / log-normal / log-logistic / Gompertz MLE、AFT 与 RMST，409/409 测试 · Parametric survival / AFT |
+| [`clinical-quasi-experimental-its-did-cli`](https://github.com/871922384/clinical-quasi-experimental-its-did-cli) | `v1.0.0` | `clinical-its-did`：分段 ITS、Newey-West HAC、AR(1) GLS、CITS 与 TWFE DiD，312/312 测试 · ITS and difference-in-differences |
+| [`clinical-nonparametric-exact-tests-cli`](https://github.com/871922384/clinical-nonparametric-exact-tests-cli) | `v1.0.0` | `clinical-nonparam`：Mann-Whitney、符号秩、Kruskal-Wallis、Friedman、精确检验与 Hodges-Lehmann 区间，361/361 测试 · Nonparametric and exact tests |
+| [`clinical-bayesian-trial-design-cli`](https://github.com/871922384/clinical-bayesian-trial-design-cli) | `v1.0.0` | `clinical-bayes-trial`：Beta-Binomial 后验、PPoS、Simon 两阶段、BOIN 与 O'Hagan assurance，297/297 测试 · Bayesian trial design |
+| [`clinical-subgroup-interaction-forest-cli`](https://github.com/871922384/clinical-subgroup-interaction-forest-cli) | `v1.0.0` | `clinical-subgroup`：2×2 亚组效应、Cochran Q / Breslow-Day / Gail-Simon 交互检验、多重校正 p 值、臂 × 亚组回归与森林图 SVG，619/619 测试 · Subgroup interaction and forest plots |
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | — | 免费临床科研工具、OA 期刊、术语、指南与核对单注解目录 · annotated free-tool directory |
-| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、116,300 页 2027 日历站、国家索引与职业指南 · shift templates and the 116,300-page 2027 site |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | — | 倒班模板、618,956 页倒班日历站、国家索引与职业指南 · shift templates and the 618,956-page calendar site |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | — | 本仓库：可下载科研与倒班模板 · this repository: downloadable research and shift templates |
+| [`871922384`](https://github.com/871922384/871922384) | — | GitHub Profile 总控页：41 个公开仓、一键安装、四个线上站点与合规边界 · GitHub Profile hub for all 41 public repositories |
 
 ## 官方产品 · Official products
 
